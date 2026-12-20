@@ -1,5 +1,6 @@
 import { Newsreader, Manrope, JetBrains_Mono } from "next/font/google";
 import LiveBackground from "../components/LiveBackground";
+import { getActiveThemeStyle } from "../config/theme";
 import "./globals.css";
 
 const newsreader = Newsreader({
@@ -30,7 +31,7 @@ export const metadata = {
     template: "%s | Syed Muhammad Zaryab Haider Naqvi",
   },
   description:
-    "Academic and professional portfolio of Syed Muhammad Zaryab Haider Naqvi — Computer Science graduate (NEDUET) and Software Engineer focused on enterprise systems, application security, and secure software engineering.",
+    "Academic and professional portfolio of Syed Muhammad Zaryab Haider Naqvi, a Computer Science graduate (NEDUET) and Software Engineer focused on enterprise systems, application security, and secure software engineering.",
   keywords: [
     "Syed Muhammad Zaryab Haider Naqvi",
     "Software Engineer",
@@ -43,7 +44,7 @@ export const metadata = {
   openGraph: {
     title: "Syed Muhammad Zaryab Haider Naqvi — Software Engineer",
     description:
-      "Building software. Exploring security. Academic and professional portfolio covering enterprise digital banking, application security, and software engineering.",
+      "Engineering software. Securing it against threats. Academic and professional portfolio covering enterprise digital banking, application security, and software engineering.",
     type: "website",
     locale: "en_US",
   },
@@ -57,6 +58,7 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
+      style={getActiveThemeStyle()}
       className={`${newsreader.variable} ${manrope.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="relative min-h-full text-ink selection:bg-lime-accent selection:text-graphite">

@@ -1,10 +1,10 @@
 export const siteConfig = {
   name: "Syed Muhammad Zaryab Haider Naqvi",
-  shortName: "Zaryab Naqvi",
-  initials: "ZN",
-  headline: "Building software. Exploring security.",
+  shortName: "Zaryab Haider",
+  initials: "ZH",
+  headline: "Engineering software. Securing it against threats.",
   descriptor:
-    "Computer Science graduate (NEDUET, 3.795 CGPA) and Software Engineer specializing in enterprise digital banking, Android application security, and secure software systems.",
+    "Software Engineer and Computer Science graduate focused on enterprise digital banking, Android application security, and resilient software architecture.",
   location: "Karachi, Pakistan",
   email: "zaryabhaider88@gmail.com",
   github: "https://github.com/ZaryabXProgrammer",
@@ -27,9 +27,9 @@ export const siteConfig = {
 
 export const aboutSection = {
   paragraphs: [
-    "I hold a Bachelor of Science in Computer Science from NED University of Engineering and Technology (NEDUET), graduating with a 3.795/4.00 CGPA, and currently work as a Software Engineer at Techlogix Pakistan on enterprise digital banking web and mobile systems.",
-    "Working on production financial software reshaped how I approach engineering. When systems support real-world financial workflows, reliability and security cannot be afterthoughts. Addressing Android application security challenges, auditing enterprise codebases for risk, and improving backend resilience under load showed me firsthand how architectural decisions govern both performance and user trust.",
-    "My academic and technical work sits at the intersection of software engineering and cybersecurity—from designing RBAC and encryption controls in my undergraduate healthcare thesis to evaluating machine learning classifiers on imbalanced network intrusion datasets. I am actively expanding this foundation toward graduate-level research in secure software systems, mobile security, and applied network defense.",
+    "I graduated with a B.S. in Computer Science from NED University of Engineering and Technology (NEDUET) and work as a Software Engineer at Techlogix Pakistan on enterprise digital banking web and mobile systems.",
+    "Building production banking software changed how I write code. When real users depend on financial software, reliability and security belong in the architecture from the start. I work on Android application security, audit enterprise codebases for vulnerabilities, and tune backend paths under heavy load.",
+    "My academic work connects software engineering with security research. For my undergraduate thesis, I built role-based access control and encryption into a centralized healthcare platform. In my network security work, I tested machine learning classifiers on imbalanced intrusion data to improve detection of rare attacks. I plan to pursue graduate study in secure software systems, mobile security, and applied network defense.",
   ],
   researchInterests: [
     {
@@ -60,15 +60,15 @@ export const experiences = [
     role: "Software Engineer",
     organization: "Techlogix Pakistan",
     location: "Karachi, Pakistan",
-    period: "Dec 2025 — Present",
+    period: "Dec 2025 – Present",
     type: "Full-time",
     summary:
       "Customizing and maintaining Oracle Banking Digital Experience (OBDX) mobile and web portals for a large-scale enterprise digital banking deployment.",
     contributions: [
       "Strengthened Android application security against banking threats through runtime integrity defenses, mobile threat detection, and hardened client-server transport controls.",
-      "Introduced Redis caching for frequently accessed endpoints to reduce database load and improve API responsiveness.",
+      "Introduced Redis caching for high-traffic endpoints to reduce database load and improve API responsiveness.",
       "Audited enterprise application codebases for security vulnerabilities, implemented remediations, and shipped security patches to production.",
-      "Analyzed production crash telemetry from Google Play Console to isolate root causes and significantly improve mobile stability.",
+      "Analyzed production crash reports from Google Play Console, isolated root causes, and improved mobile stability.",
     ],
     stack: [
       "Java",
@@ -84,7 +84,7 @@ export const experiences = [
     role: "Software Development Trainee Engineer",
     organization: "Techlogix Pakistan",
     location: "Karachi, Pakistan",
-    period: "Sep 2025 — Dec 2025",
+    period: "Sep 2025 – Dec 2025",
     type: "Full-time",
     summary:
       "Completed enterprise banking engineering onboarding and built full-stack enterprise web features.",
@@ -98,7 +98,7 @@ export const experiences = [
     role: "Full Stack Developer",
     organization: "Upwork (Independent)",
     location: "Remote",
-    period: "May 2024 — Aug 2025",
+    period: "May 2024 – Aug 2025",
     type: "Freelance",
     summary:
       "Delivered full-stack web applications and Web3 platforms for international clients.",
@@ -120,12 +120,12 @@ export const experiences = [
     role: "React Developer",
     organization: "Neuro Computation Lab (NCL - NED)",
     location: "Karachi, Pakistan",
-    period: "Mar 2024 — May 2024",
+    period: "Mar 2024 – May 2024",
     type: "Lab Role",
     summary:
       "Contributed frontend engineering improvements to the Dastaan.io React application.",
     contributions: [
-      "Diagnosed and resolved frontend bugs to improve overall application stability.",
+      "Diagnosed and resolved frontend bugs to improve application stability.",
       "Refined UI components for visual consistency and responsive behavior across screen sizes.",
     ],
     stack: ["React.js", "JavaScript", "CSS"],
@@ -146,18 +146,18 @@ export const projects = [
     coverImage: null,
     stack: ["Python", "HTTP/TLS", "OWASP Top 10", "Socket Programming"],
     context:
-      "Many introductory web scanners rely exclusively on surface-level header checks or produce high false-positive rates without verifying whether an issue is actually exploitable.",
+      "Most basic web scanners check surface headers alone and return false positives without testing whether a flaw is exploitable.",
     contribution:
-      "Designed and implemented a modular Python vulnerability scanner that pairs passive configuration checks with controlled active verification.",
+      "I designed and built a modular Python vulnerability scanner that pairs passive configuration checks with controlled active verification.",
     technicalApproach: [
       "Checks web targets for Cross-Site Scripting (XSS), Cross-Site Request Forgery (CSRF), and SQL Injection (SQLi) vectors.",
-      "Performs passive posture analysis covering HTTP security headers, SSL/TLS configuration gaps, and exposed open ports.",
-      "Combines passive detection with active testing routines in Python to confirm exploitability in authorized test environments.",
+      "Runs passive checks covering HTTP security headers, SSL/TLS configuration gaps, and exposed open ports.",
+      "Pairs passive detection with active Python routines to confirm exploitability in authorized test environments.",
     ],
     challenges:
-      "Balancing thorough payload testing against false positives while keeping the scanning logic strictly scoped to authorized targets and educational labs.",
+      "Balancing thorough payload tests against false positives while keeping every scan scoped to authorized targets and labs.",
     learned:
-      "Deepened practical understanding of how HTTP parsing, missing security headers, and improper input handling create exploitable attack surfaces—and how defensive coding prevents them.",
+      "I saw firsthand how HTTP parsing, missing security headers, and weak input handling create exploitable flaws, and how defensive coding blocks them.",
     gallery: [],
   },
   {
@@ -187,7 +187,7 @@ export const projects = [
       "RBAC & Encryption",
     ],
     context:
-      "Fragmented paper-based medical records force patients to repeat histories across clinics and hinder timely clinical decisions. CareCentral was built as our NEDUET Final Year Project (supervised by Dr. Shariq Mahmood Khan) to centralize health records in a secure digital workflow.",
+      "Fragmented paper-based medical records force patients to repeat histories across clinics and hinder timely clinical decisions. We built CareCentral as our NEDUET Final Year Project (supervised by Dr. Shariq Mahmood Khan) to centralize health records in a secure digital workflow.",
     contribution:
       "Co-designed and engineered the platform architecture, separate doctor and patient portals, remote video consultation and e-prescription flows, and core security controls.",
     technicalApproach: [
@@ -196,9 +196,9 @@ export const projects = [
       "Built remote consultations, digital e-prescriptions, PMC doctor verification workflows, multilingual (English/Urdu) support, and Swagger API documentation.",
     ],
     challenges:
-      "Designing an access model that keeps patient records strictly private while still allowing seamless consultation handoffs and verifiable e-prescriptions.",
+      "Designing an access model that keeps patient records private while allowing smooth consultation handoffs and verifiable e-prescriptions.",
     learned:
-      "Healthcare software requires privacy-by-design from schema creation onward—retrofitting RBAC, audit trails, and encryption after launch is far riskier and harder.",
+      "Healthcare software needs privacy in the database schema before writing application code. Retrofitting RBAC, audit logs, and encryption after launch creates avoidable risk.",
     gallery: [
       {
         src: "/images/carecentral-ui.jpg",
@@ -241,7 +241,7 @@ export const projects = [
     },
     stack: ["Next.js", "React.js", "Tailwind CSS", "Ethers.js", "Solidity", "Web3 Wallet"],
     context:
-      "Built to showcase and operate the Sentinel UBX blockchain gaming ecosystem, giving players and ecosystem participants a single interface to connect Web3 wallets, inspect contract details, and explore NFT/gaming assets.",
+      "Built for the Sentinel UBX blockchain gaming ecosystem, this web platform gives players and participants a single interface to connect Web3 wallets, inspect contract details, and explore NFT and gaming assets.",
     contribution:
       "Engineered the responsive frontend architecture, Web3 Connect Wallet workflow, smart contract address presentation, and multi-section ecosystem experience deployed on Vercel.",
     technicalApproach: [
@@ -290,7 +290,7 @@ export const projects = [
     coverImage: null,
     stack: ["Python", "Scikit-learn", "XGBoost", "UNSW-NB15", "Data Preprocessing"],
     context:
-      "Most network traffic is normal, while serious attacks like Shellcode and Worms appear far less often. Because of this imbalance, standard machine learning models often miss rare attacks even when their overall accuracy looks high.",
+      "Most network traffic is benign, while attacks like Shellcode and Worms make up a tiny fraction of records. Standard machine learning models miss these rare classes even when headline accuracy looks high.",
     contribution:
       "Built and tested a Python pipeline comparing three ML models across normal traffic and nine attack types (including DoS, Exploits, Reconnaissance, Worms, and Shellcode).",
     technicalApproach: [
@@ -301,7 +301,7 @@ export const projects = [
     challenges:
       "Catching rare attacks like Shellcode and Worms without triggering too many false alarms on normal traffic.",
     learned:
-      "In security machine learning, overall accuracy can be misleading—tracking per-attack recall is what actually shows whether a model catches real threats.",
+      "In security machine learning, headline accuracy hides failures on rare threats. Tracking per-attack recall shows whether a model catches real intrusions.",
     gallery: [],
   },
   {
@@ -321,7 +321,7 @@ export const projects = [
     contribution:
       "Developed the full-stack SaaS workflow enabling document upload, automated AI data extraction and risk scoring, live bank data retrieval, and subscription billing.",
     technicalApproach: [
-      "Integrated Plaid to securely connect user bank accounts and retrieve structured financial data.",
+      "Integrated Plaid to connect user bank accounts and retrieve structured financial data.",
       "Automated calculation of cash flow, EBITDA, and debt ratios alongside AI-extracted document risk scores.",
       "Implemented Stripe subscription billing and gated workspace access.",
     ],
@@ -337,7 +337,7 @@ export const education = {
   degree: "Bachelor of Science in Computer Science",
   institution: "NED University of Engineering and Technology (NEDUET)",
   location: "Karachi, Pakistan",
-  period: "Oct 2021 — Sep 2025",
+  period: "Oct 2021 – Sep 2025",
   cgpa: "3.795 / 4.00",
   credits: "132 Credit Hours (EQF Level 6)",
   thesis: "A Centralized Healthcare Platform with Enhanced Services and Consultations",
@@ -383,17 +383,33 @@ export const certifications = [
 
 export const awards = [
   {
+    title: "Achiever of the Month",
+    issuer: "Techlogix Pakistan",
+    date: "Apr 2026",
+    highlight: "Engineering & Security Recognition",
+    description:
+      "Earned recognition for shipping production banking features, strengthening Android mobile security against emerging attack vectors, and providing extended onsite engineering support.",
+    image: {
+      src: "/images/award-techlogix-achiever.jpg",
+      alt: "Techlogix Achiever of the Month April 2026 certificate awarded to Syed Muhammad Zaryab Haider Naqvi",
+      width: 1200,
+      height: 980,
+      fit: "contain",
+    },
+  },
+  {
     title: "Runner-up — Anryton Blockchain Hackathon",
     issuer: "Anryton & NIC Karachi",
-    date: "2024 / 2025",
+    date: "Feb 2024",
     highlight: "2nd Place · PKR 300,000 Prize",
     description:
-      "Built a high-volume decentralized Web3 game on the Anryton mainnet supporting concurrent player interactions, placing 2nd overall.",
+      "Built a high-volume decentralized Web3 game on the Anryton mainnet supporting concurrent player interactions, placing 2nd.",
     image: {
       src: "/images/competition-anryton.jpg",
       alt: "Team receiving the 2nd Place PKR 300,000 prize check at the Anryton Blockchain Hackathon at NIC Karachi",
       width: 1200,
       height: 675,
+      fit: "cover",
     },
   },
   {
@@ -408,16 +424,8 @@ export const awards = [
       alt: "Receiving 2nd position award at NEDUET CSIT TechFest WebCode Competition on April 26, 2025",
       width: 1200,
       height: 900,
+      fit: "cover",
     },
-  },
-  {
-    title: "Achiever of the Month",
-    issuer: "Techlogix Pakistan",
-    date: "Apr 2026",
-    highlight: "Engineering & Security Recognition",
-    description:
-      "Recognized for shipping production banking features including the transaction statement engine, adding Android native-layer security controls against an emerging screen-mirroring attack, and providing extended onsite support.",
-    image: null,
   },
 ];
 

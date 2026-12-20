@@ -8,9 +8,9 @@ export default function ProjectCard({ project }) {
         {project.coverImage && (
           <Link
             href={`/projects/${project.slug}`}
-            className="block overflow-hidden border-b border-line/70 bg-[#0d100e]"
+            className="block overflow-hidden border-b border-line/70 bg-graphite"
           >
-            <div className="relative aspect-[16/9] w-full overflow-hidden p-2">
+            <div className="relative aspect-[16/9] w-full overflow-hidden">
               <Image
                 src={project.coverImage.src}
                 alt={project.coverImage.alt}
@@ -65,6 +65,7 @@ export default function ProjectCard({ project }) {
           className="font-medium text-lime-accent transition-colors hover:text-lime-soft"
         >
           Read case study
+          <span className="sr-only"> for {project.title}</span>
         </Link>
 
         <div className="flex items-center gap-4">
@@ -76,6 +77,7 @@ export default function ProjectCard({ project }) {
               className="text-muted transition-colors hover:text-ink"
             >
               Source code
+              <span className="sr-only"> for {project.title}</span>
             </a>
           )}
           {project.liveUrl && (
@@ -86,6 +88,7 @@ export default function ProjectCard({ project }) {
               className="text-muted transition-colors hover:text-ink"
             >
               Live site
+              <span className="sr-only"> for {project.title}</span>
             </a>
           )}
         </div>

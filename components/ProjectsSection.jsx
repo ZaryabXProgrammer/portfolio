@@ -34,17 +34,12 @@ export default function ProjectsSection({ projects }) {
     <section id="projects" className="scroll-mt-20 border-b border-line/80">
       <div className="w-full px-6 py-20 sm:px-10 md:py-28 lg:px-16 xl:px-24">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-          <div>
-            <p className="font-mono text-xs tracking-wide text-lime-accent">
-              Engineering &amp; Security Work
-            </p>
-            <h2 className="font-display mt-2 text-4xl font-medium text-ink sm:text-5xl">
-              Selected Projects
-            </h2>
-          </div>
+          <h2 className="font-display text-4xl font-medium text-ink sm:text-5xl">
+            Selected Projects
+          </h2>
 
           <div
-            role="tablist"
+            role="group"
             aria-label="Filter projects by category"
             className="flex flex-wrap gap-2"
           >
@@ -54,12 +49,11 @@ export default function ProjectsSection({ projects }) {
                 <button
                   key={f.id}
                   type="button"
-                  role="tab"
-                  aria-selected={isActive}
+                  aria-pressed={isActive}
                   onClick={() => setActiveFilter(f.id)}
-                  className={`rounded-full px-4 py-2 text-sm font-medium transition-all ${
+                  className={`rounded-md px-4 py-2 text-sm font-medium transition-colors ${
                     isActive
-                      ? "bg-lime-accent text-graphite shadow-[0_0_24px_rgba(183,243,74,0.25)]"
+                      ? "bg-lime-accent text-graphite"
                       : "border border-line bg-charcoal/70 text-muted hover:border-muted/60 hover:text-ink"
                   }`}
                 >

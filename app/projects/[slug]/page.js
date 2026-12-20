@@ -33,7 +33,7 @@ export default async function ProjectDetailPage({ params }) {
       <Navbar />
 
       <main id="main-content" className="flex-1">
-        <article className="w-full px-6 py-14 sm:px-10 md:py-20 lg:px-16 xl:px-24">
+        <article className="mx-auto w-full max-w-5xl px-6 py-14 sm:px-10 md:py-20 lg:px-12">
           <Link
             href="/#projects"
             className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-lime-accent"
@@ -170,8 +170,8 @@ export default async function ProjectDetailPage({ params }) {
                         width={item.width}
                         height={item.height}
                         priority={idx === 0}
-                        sizes="(max-width: 896px) 100vw, 832px"
-                        className="h-auto w-full object-contain bg-graphite"
+                        sizes="(max-width: 1024px) 100vw, 960px"
+                        className="h-auto max-h-[80vh] w-full bg-graphite object-contain"
                       />
                       {item.caption && (
                         <figcaption className="border-t border-line px-5 py-3 text-xs text-muted">

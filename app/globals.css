@@ -1,14 +1,20 @@
 @import "tailwindcss";
 
+/* =========================================================
+   GLOBAL THEME CONTROLS — edit these tokens to re-theme
+   the entire site (including the live canvas & glows).
+   ========================================================= */
 :root {
-  --bg-base: #121412;
-  --bg-surface: #1c201d;
-  --bg-surface-elevated: #232824;
-  --accent: #b7f34a;
-  --accent-soft: #d5f7a1;
-  --text-primary: #f1f2eb;
-  --text-muted: #92998f;
-  --border-subtle: #343a33;
+  --bg-base: #101820;
+  --bg-surface: #1B2836;
+  --bg-surface-rgb: 27, 40, 54;
+  --bg-surface-elevated: #263B4A;
+  --accent: #42D6C5;
+  --accent-soft: #A5F3E8;
+  --accent-rgb: 66, 214, 197;
+  --text-primary: #F0F4F7;
+  --text-muted: #9BAAB5;
+  --border-subtle: #354653;
 }
 
 @theme inline {
@@ -54,19 +60,15 @@ h4 {
 }
 
 .bg-dot-grid {
-  background-image: radial-gradient(
-    rgba(241, 242, 235, 0.14) 1px,
-    transparent 1px
-  );
+  background-image: radial-gradient(rgba(241, 242, 235, 0.14) 1px,
+      transparent 1px);
   background-size: 28px 28px;
 }
 
 .glass-panel {
-  background: linear-gradient(
-    180deg,
-    rgba(28, 32, 29, 0.78) 0%,
-    rgba(20, 23, 21, 0.88) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(var(--bg-surface-rgb), 0.78) 0%,
+      rgba(var(--bg-surface-rgb), 0.92) 100%);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(241, 242, 235, 0.08);
@@ -78,10 +80,10 @@ h4 {
 }
 
 .glass-panel-hover:hover {
-  border-color: rgba(183, 243, 74, 0.35);
+  border-color: rgba(var(--accent-rgb), 0.35);
   transform: translateY(-2px);
   box-shadow:
-    inset 0 1px 0 rgba(183, 243, 74, 0.18),
+    inset 0 1px 0 rgba(var(--accent-rgb), 0.18),
     0 18px 40px -24px rgba(0, 0, 0, 0.75);
 }
 
@@ -101,6 +103,7 @@ button:focus-visible {
   html {
     scroll-behavior: auto;
   }
+
   *,
   *::before,
   *::after {

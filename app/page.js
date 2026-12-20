@@ -28,20 +28,14 @@ export default function HomePage() {
           <div className="flex min-h-[82vh] w-full flex-col justify-between">
             <div className="grid w-full flex-1 items-center gap-12 px-6 py-20 sm:px-10 lg:grid-cols-12 lg:px-16 lg:py-24 xl:px-24">
               <div className="lg:col-span-7 xl:col-span-8">
-                <div className="inline-flex items-center gap-2.5 rounded-full border border-lime-accent/25 bg-charcoal/75 px-4 py-1.5 backdrop-blur-md">
-                  <span
-                    aria-hidden="true"
-                    className="h-2 w-2 rounded-full bg-lime-accent shadow-[0_0_10px_#B7F34A]"
-                  />
-                  <span className="font-mono text-xs text-lime-soft sm:text-sm">
-                    {siteConfig.name} · {siteConfig.location}
-                  </span>
-                </div>
+                <p className="font-mono text-sm text-lime-soft">
+                  {siteConfig.name} · {siteConfig.location}
+                </p>
 
-                <h1 className="mt-7 font-sans text-5xl font-bold leading-[1.03] tracking-tight text-ink sm:text-6xl lg:text-7xl xl:text-[5.5rem]">
-                  Building software.
+                <h1 className="mt-5 font-sans text-5xl font-bold leading-[1.03] tracking-tight text-ink sm:text-6xl lg:text-7xl xl:text-[5.5rem]">
+                  Engineering software.
                   <span className="font-display mt-1 block font-normal italic text-lime-soft">
-                    Exploring security.
+                    Securing it against threats.
                   </span>
                 </h1>
 
@@ -53,7 +47,7 @@ export default function HomePage() {
                   <a
                     href={siteConfig.cvPath}
                     download={siteConfig.cvFilename}
-                    className="inline-flex items-center gap-2.5 rounded-lg bg-lime-accent px-7 py-3.5 text-[15px] font-semibold text-graphite shadow-[0_0_30px_rgba(183,243,74,0.22)] transition-all hover:bg-lime-soft hover:shadow-[0_0_38px_rgba(183,243,74,0.34)]"
+                    className="inline-flex items-center gap-2.5 rounded-lg bg-lime-accent px-7 py-3.5 text-[15px] font-semibold text-graphite transition-colors hover:bg-lime-soft"
                   >
                     <svg
                       aria-hidden="true"
@@ -103,38 +97,66 @@ export default function HomePage() {
 
               <aside
                 aria-label="Academic and professional summary"
-                className="glass-panel relative overflow-hidden rounded-2xl p-8 lg:col-span-5 xl:col-span-4"
+                className="glass-panel relative overflow-hidden rounded-2xl lg:col-span-5 xl:col-span-4"
               >
                 <div
                   aria-hidden="true"
-                  className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-lime-accent/60 to-transparent"
+                  className="absolute inset-x-0 top-0 z-10 h-px bg-gradient-to-r from-transparent via-lime-accent/60 to-transparent"
                 />
-                <p className="font-mono text-xs text-lime-accent">
-                  Candidate Overview
-                </p>
-                <dl className="mt-5 divide-y divide-line/70">
-                  {siteConfig.dossierStats.map((item) => (
-                    <div
-                      key={item.label}
-                      className="flex flex-col gap-1 py-4 first:pt-0 last:pb-0"
-                    >
-                      <dt className="font-mono text-xs text-muted">
-                        {item.label}
-                      </dt>
-                      <dd className="text-base font-medium text-ink">
-                        {item.value}
-                      </dd>
-                    </div>
-                  ))}
-                </dl>
+
+                {/* Editorial Portrait */}
+                <div className="relative aspect-[4/3] w-full overflow-hidden border-b border-line/70 bg-graphite">
+                  <Image
+                    src="/images/zaryab-portrait.jpg"
+                    alt="Graduation portrait of Syed Muhammad Zaryab Haider Naqvi, B.S. Computer Science, NEDUET"
+                    fill
+                    priority
+                    unoptimized
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="object-cover object-top brightness-[0.95] contrast-[1.03]"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-transparent opacity-85"
+                  />
+                  <div className="absolute right-5 bottom-3.5 left-5 flex items-center justify-between">
+                    <span className="font-mono text-xs text-lime-soft">
+                      B.S. Computer Science · NEDUET
+                    </span>
+                    <span className="rounded-full border border-lime-accent/35 bg-graphite/80 px-2.5 py-0.5 font-mono text-[11px] text-lime-accent backdrop-blur-md">
+                      Class of 2025
+                    </span>
+                  </div>
+                </div>
+
+                <div className="p-7">
+                  <dl className="divide-y divide-line/70">
+                    {siteConfig.dossierStats.map((item) => (
+                      <div
+                        key={item.label}
+                        className="flex flex-col gap-1 py-3.5 first:pt-0 last:pb-0"
+                      >
+                        <dt className="font-mono text-xs text-muted">
+                          {item.label}
+                        </dt>
+                        <dd className="text-[15px] font-medium text-ink">
+                          {item.value}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                </div>
               </aside>
             </div>
 
             {/* Evidence Strip */}
             <div className="border-t border-line/80 bg-charcoal/55 backdrop-blur-md">
-              <div className="grid w-full grid-cols-2 divide-y divide-line/70 px-2 sm:grid-cols-4 sm:divide-x sm:divide-y-0 sm:px-6 lg:px-12 xl:px-20">
+              <div className="grid w-full grid-cols-2 px-2 sm:grid-cols-4 sm:px-6 lg:px-12 xl:px-20">
                 {siteConfig.highlights.map((item) => (
-                  <div key={item.label} className="px-4 py-7 sm:px-6">
+                  <div
+                    key={item.label}
+                    className="border-line/70 px-4 py-7 sm:px-6 [&:nth-child(even)]:border-l [&:nth-child(n+3)]:border-t sm:[&:nth-child(n+2)]:border-l sm:[&:nth-child(n+3)]:border-t-0"
+                  >
                     <p className="font-display text-3xl font-medium text-lime-accent lg:text-4xl">
                       {item.metric}
                     </p>
@@ -151,10 +173,7 @@ export default function HomePage() {
         {/* About & Cybersecurity Direction */}
         <section id="about" className="scroll-mt-20 border-b border-line/80">
           <div className="w-full px-6 py-20 sm:px-10 md:py-28 lg:px-16 xl:px-24">
-            <p className="font-mono text-xs tracking-wide text-lime-accent">
-              Background &amp; Research Focus
-            </p>
-            <h2 className="font-display mt-2 text-4xl font-medium text-ink sm:text-5xl">
+            <h2 className="font-display text-4xl font-medium text-ink sm:text-5xl">
               About &amp; Security Direction
             </h2>
 
@@ -195,14 +214,9 @@ export default function HomePage() {
         <section id="experience" className="scroll-mt-20 border-b border-line/80">
           <div className="w-full px-6 py-20 sm:px-10 md:py-28 lg:px-16 xl:px-24">
             <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
-              <div>
-                <p className="font-mono text-xs tracking-wide text-lime-accent">
-                  Industry &amp; Engineering
-                </p>
-                <h2 className="font-display mt-2 text-4xl font-medium text-ink sm:text-5xl">
-                  Professional Experience
-                </h2>
-              </div>
+              <h2 className="font-display text-4xl font-medium text-ink sm:text-5xl">
+                Professional Experience
+              </h2>
               <p className="text-base text-muted">
                 Enterprise banking, full-stack engineering, and applied research labs
               </p>
@@ -268,10 +282,7 @@ export default function HomePage() {
         {/* Academic Profile & Certifications */}
         <section id="academic" className="scroll-mt-20 border-b border-line/80">
           <div className="w-full px-6 py-20 sm:px-10 md:py-28 lg:px-16 xl:px-24">
-            <p className="font-mono text-xs tracking-wide text-lime-accent">
-              Education &amp; Credentials
-            </p>
-            <h2 className="font-display mt-2 text-4xl font-medium text-ink sm:text-5xl">
+            <h2 className="font-display text-4xl font-medium text-ink sm:text-5xl">
               Academic Profile &amp; Certifications
             </h2>
 
@@ -351,44 +362,43 @@ export default function HomePage() {
         <section id="awards" className="scroll-mt-20 border-b border-line/80">
           <div className="w-full px-6 py-20 sm:px-10 md:py-28 lg:px-16 xl:px-24">
             <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
-              <div>
-                <p className="font-mono text-xs tracking-wide text-lime-accent">
-                  Recognition &amp; Podium Finishes
-                </p>
-                <h2 className="font-display mt-2 text-4xl font-medium text-ink sm:text-5xl">
-                  Honours &amp; Competitions
-                </h2>
-              </div>
+              <h2 className="font-display text-4xl font-medium text-ink sm:text-5xl">
+                Honours &amp; Competitions
+              </h2>
               <p className="text-base text-muted">
                 Hackathon placements, university competitions, and engineering recognition
               </p>
             </div>
 
-            <div className="mt-12 grid gap-8 md:grid-cols-2">
+            <div className="mt-12 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
               {photoAwards.map((award) => (
                 <article
                   key={award.title}
                   className="glass-panel glass-panel-hover group overflow-hidden rounded-2xl"
                 >
-                  <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-line/70 bg-graphite">
+                  <div className="relative aspect-[16/11] w-full overflow-hidden border-b border-line/70 bg-graphite">
                     <Image
                       src={award.image.src}
                       alt={award.image.alt}
                       fill
                       quality={92}
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className={
+                        award.image.fit === "contain"
+                          ? "object-contain p-2 brightness-[0.88] transition-all duration-500 group-hover:scale-[1.02] group-hover:brightness-95"
+                          : "object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+                      }
                     />
-                    <span className="absolute top-4 left-4 rounded-full border border-lime-accent/40 bg-graphite/85 px-3.5 py-1 font-mono text-xs font-medium text-lime-accent backdrop-blur-md">
+                    <span className="absolute top-3.5 left-3.5 rounded-full border border-lime-accent/40 bg-graphite/85 px-3 py-1 font-mono text-xs font-medium text-lime-accent backdrop-blur-md">
                       {award.highlight}
                     </span>
                   </div>
-                  <div className="p-8">
+                  <div className="p-7">
                     <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                       <span className="text-sm text-muted">{award.issuer}</span>
                       <span className="font-mono text-muted">{award.date}</span>
                     </div>
-                    <h3 className="mt-2 text-2xl font-semibold text-ink">
+                    <h3 className="mt-2 text-xl font-semibold text-ink">
                       {award.title}
                     </h3>
                     <p className="mt-3 text-[15px] leading-relaxed text-muted">
@@ -413,7 +423,7 @@ export default function HomePage() {
                       <span className="font-mono text-muted">{award.date}</span>
                     </div>
                     <h3 className="mt-2 text-xl font-semibold text-ink">
-                      {award.title} — {award.issuer}
+                      {award.title} · {award.issuer}
                     </h3>
                     <p className="mt-2.5 max-w-4xl text-[15px] leading-relaxed text-muted">
                       {award.description}
@@ -435,7 +445,7 @@ export default function HomePage() {
                       className="glass-panel glass-panel-hover flex flex-col gap-5 rounded-xl p-5 sm:flex-row sm:items-center"
                     >
                       {item.image && (
-                        <div className="relative aspect-[16/11] w-full shrink-0 overflow-hidden rounded-lg border border-line bg-[#0d100e] sm:w-48">
+                        <div className="relative aspect-[16/11] w-full shrink-0 overflow-hidden rounded-lg border border-line bg-graphite sm:w-48">
                           <Image
                             src={item.image.src}
                             alt={item.image.alt}
@@ -474,10 +484,7 @@ export default function HomePage() {
         {/* Technical Skills */}
         <section className="border-b border-line/80">
           <div className="w-full px-6 py-20 sm:px-10 md:py-28 lg:px-16 xl:px-24">
-            <p className="font-mono text-xs tracking-wide text-lime-accent">
-              Stack &amp; Tooling
-            </p>
-            <h2 className="font-display mt-2 text-4xl font-medium text-ink sm:text-5xl">
+            <h2 className="font-display text-4xl font-medium text-ink sm:text-5xl">
               Technical Skills
             </h2>
 
@@ -525,7 +532,7 @@ export default function HomePage() {
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="inline-flex items-center rounded-lg bg-lime-accent px-6 py-3.5 text-[15px] font-semibold text-graphite shadow-[0_0_28px_rgba(183,243,74,0.2)] transition-all hover:bg-lime-soft"
+                  className="inline-flex items-center rounded-lg bg-lime-accent px-6 py-3.5 text-[15px] font-semibold text-graphite transition-colors hover:bg-lime-soft"
                 >
                   {siteConfig.email}
                 </a>

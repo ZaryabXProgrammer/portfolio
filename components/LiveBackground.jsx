@@ -15,6 +15,11 @@ export default function LiveBackground() {
       "(prefers-reduced-motion: reduce)"
     ).matches;
 
+    const accentRgb =
+      getComputedStyle(document.documentElement)
+        .getPropertyValue("--accent-rgb")
+        .trim() || "183, 243, 74";
+
     let animationFrameId;
     let width = (canvas.width = window.innerWidth);
     let height = (canvas.height = window.innerHeight);
@@ -74,8 +79,8 @@ export default function LiveBackground() {
         ctx.beginPath();
         ctx.arc(n.x, n.y, nearMouse ? n.r + 1 : n.r, 0, Math.PI * 2);
         ctx.fillStyle = nearMouse
-          ? "rgba(183, 243, 74, 0.72)"
-          : "rgba(183, 243, 74, 0.24)";
+          ? `rgba(${accentRgb}, 0.72)`
+          : `rgba(${accentRgb}, 0.24)`;
         ctx.fill();
 
         // Connections between nearby nodes
@@ -90,7 +95,7 @@ export default function LiveBackground() {
             ctx.beginPath();
             ctx.moveTo(n.x, n.y);
             ctx.lineTo(other.x, other.y);
-            ctx.strokeStyle = `rgba(183, 243, 74, ${alpha.toFixed(3)})`;
+            ctx.strokeStyle = `rgba(${accentRgb}, ${alpha.toFixed(3)})`;
             ctx.lineWidth = 0.8;
             ctx.stroke();
           }
@@ -102,7 +107,7 @@ export default function LiveBackground() {
           ctx.beginPath();
           ctx.moveTo(n.x, n.y);
           ctx.lineTo(mouse.x, mouse.y);
-          ctx.strokeStyle = `rgba(183, 243, 74, ${alpha.toFixed(3)})`;
+          ctx.strokeStyle = `rgba(${accentRgb}, ${alpha.toFixed(3)})`;
           ctx.lineWidth = 0.9;
           ctx.stroke();
         }
@@ -129,17 +134,7 @@ export default function LiveBackground() {
       className="pointer-events-none fixed inset-0 -z-10 overflow-hidden bg-graphite"
     >
       {/* Subtle architectural dot grid */}
-      <div className="bg-dot-grid absolute inset-0 opacity-40" />
-
-      {/* Atmospheric radial glow */}
-      <div
-        className="absolute -top-40 left-1/4 h-[520px] w-[720px] -translate-x-1/2 rounded-full blur-[130px]"
-        style={{ background: "rgba(183, 243, 74, 0.075)" }}
-      />
-      <div
-        className="absolute right-0 bottom-0 h-[420px] w-[520px] rounded-full blur-[140px]"
-        style={{ background: "rgba(183, 243, 74, 0.045)" }}
-      />
+      <div className="bg-dot-grid absolute inset-0 opacity-30" />
 
       {/* Live interactive topology canvas */}
       <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" />

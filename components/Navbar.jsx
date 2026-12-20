@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { siteConfig } from "../data/portfolio";
 
@@ -16,6 +16,15 @@ const navLinks = [
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
+  useEffect(() => {
+    if (!menuOpen) return;
+    const handleKeyDown = (e) => {
+      if (e.key === "Escape") setMenuOpen(false);
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [menuOpen]);
+
   return (
     <header className="sticky top-0 z-40 border-b border-line/80 bg-graphite/75 backdrop-blur-md">
       <div className="flex h-20 w-full items-center justify-between px-6 sm:px-10 lg:px-16 xl:px-24">
@@ -23,10 +32,25 @@ export default function Navbar() {
           href="/"
           className="flex items-center gap-3 text-base font-semibold tracking-tight text-ink transition-colors hover:text-lime-soft"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded border border-line bg-charcoal font-mono text-xs font-medium text-lime-accent">
-            {siteConfig.initials}
+          <span
+            aria-hidden="true"
+            className="flex h-9 w-9 items-center justify-center rounded-md border border-lime-accent/35 bg-charcoal text-lime-accent shadow-[0_0_16px_rgba(var(--accent-rgb),0.14)]"
+          >
+            <svg
+              className="h-4 w-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <polyline points="8 6 2 12 8 18" />
+              <polyline points="16 6 22 12 16 18" />
+              <line x1="14" y1="4" x2="10" y2="20" />
+            </svg>
           </span>
-          <span className="hidden sm:inline">{siteConfig.shortName}</span>
+          <span>{siteConfig.shortName}</span>
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-8 md:flex">

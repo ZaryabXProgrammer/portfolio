@@ -6,14 +6,17 @@ export default function NotFound() {
   return (
     <div className="flex min-h-screen flex-col">
       <Navbar />
-      <main className="flex w-full flex-1 flex-col items-start justify-center px-6 py-24 sm:px-10 lg:px-16 xl:px-24">
+      <main
+        id="main-content"
+        className="flex w-full flex-1 flex-col items-start justify-center px-6 py-24 sm:px-10 lg:px-16 xl:px-24"
+      >
         <p className="font-mono text-sm text-lime-accent">404</p>
         <h1 className="font-display mt-2 text-4xl font-medium text-ink sm:text-5xl">
           Page not found
         </h1>
         <p className="mt-3 max-w-md text-sm leading-relaxed text-muted">
-          The page you requested does not exist or has been moved. Return to the
-          portfolio overview to browse experience, projects, and academic records.
+          This page does not exist. Return to the portfolio overview to browse
+          experience, projects, and academic records.
         </p>
         <Link
           href="/"
