@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
 import ProjectCard from "./ProjectCard";
 
 const filters = [
@@ -17,10 +18,12 @@ function matchesFilter(project, filterId) {
     return cat.includes("security") || cat.includes("ml");
   }
   if (filterId === "thesis") {
-    return cat.includes("thesis") || cat.includes("academic");
+    return cat.includes("thesis");
   }
   if (filterId === "fullstack") {
-    return cat.includes("web3") || cat.includes("saas") || cat.includes("full-stack");
+    return (
+      cat.includes("web3") || cat.includes("saas") || cat.includes("full-stack")
+    );
   }
   return true;
 }
@@ -51,24 +54,46 @@ export default function ProjectsSection({ projects }) {
                   type="button"
                   aria-pressed={isActive}
                   onClick={() => setActiveFilter(f.id)}
-                  className={`rounded-md px-4 py-2 text-sm font-medium transition-colors ${
+                  className={`relative rounded-md px-4 py-2 text-sm font-medium transition-colors ${
                     isActive
-                      ? "bg-lime-accent text-graphite"
+                      ? "text-graphite"
                       : "border border-line bg-charcoal/70 text-muted hover:border-muted/60 hover:text-ink"
                   }`}
                 >
-                  {f.label}
+                  {isActive && (
+                    <motion.span
+                      layoutId="project-filter-pill"
+                      transition={{ type: "spring", stiffness: 420, damping: 32 }}
+                      className="absolute inset-0 -z-10 rounded-md bg-lime-accent"
+                    />
+                  )}
+                  <span className="relative z-10">{f.label}</span>
                 </button>
               );
             })}
           </div>
         </div>
 
-        <div className="mt-12 grid gap-7 md:grid-cols-2 xl:grid-cols-3">
-          {filtered.map((project) => (
-            <ProjectCard key={project.slug} project={project} />
-          ))}
-        </div>
+        <motion.div
+          layout
+          className="mt-12 grid gap-7 md:grid-cols-2 xl:grid-cols-3"
+        >
+          <AnimatePresence mode="popLayout">
+            {filtered.map((project) => (
+              <motion.div
+                key={project.slug}
+                layout
+                initial={{ opacity: 0, y: 14, scale: 0.98 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.96 }}
+                transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+                className="flex"
+              >
+                <ProjectCard project={project} />
+              </motion.div>
+            ))}
+          </AnimatePresence>
+        </motion.div>
       </div>
     </section>
   );

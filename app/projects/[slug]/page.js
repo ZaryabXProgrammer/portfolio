@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Navbar from "../../../components/Navbar";
 import Footer from "../../../components/Footer";
+import TechBadge from "../../../components/TechBadge";
 import { projects } from "../../../data/portfolio";
 
 export function generateStaticParams() {
@@ -89,14 +90,9 @@ export default async function ProjectDetailPage({ params }) {
               )}
             </div>
 
-            <ul className="mt-6 flex flex-wrap gap-1.5" aria-label="Technical stack">
+            <ul className="mt-6 flex flex-wrap gap-2" aria-label="Technical stack">
               {project.stack.map((tech) => (
-                <li
-                  key={tech}
-                  className="rounded border border-line bg-charcoal px-2.5 py-1 font-mono text-xs text-muted"
-                >
-                  {tech}
-                </li>
+                <TechBadge key={tech} name={tech} size="sm" />
               ))}
             </ul>
           </header>
@@ -162,17 +158,23 @@ export default async function ProjectDetailPage({ params }) {
                   {project.gallery.map((item, idx) => (
                     <figure
                       key={item.src}
-                      className="overflow-hidden rounded-lg border border-line bg-charcoal"
+                      className="group overflow-hidden rounded-lg border border-line bg-charcoal"
                     >
-                      <Image
-                        src={item.src}
-                        alt={item.alt}
-                        width={item.width}
-                        height={item.height}
-                        priority={idx === 0}
-                        sizes="(max-width: 1024px) 100vw, 960px"
-                        className="h-auto max-h-[80vh] w-full bg-graphite object-contain"
-                      />
+                      <div className="relative">
+                        <Image
+                          src={item.src}
+                          alt={item.alt}
+                          width={item.width}
+                          height={item.height}
+                          priority={idx === 0}
+                          sizes="(max-width: 1024px) 100vw, 960px"
+                          className="h-auto max-h-[80vh] w-full bg-graphite object-contain"
+                        />
+                        <div
+                          aria-hidden="true"
+                          className="theme-image-tint pointer-events-none absolute inset-0 opacity-75 group-hover:opacity-20"
+                        />
+                      </div>
                       {item.caption && (
                         <figcaption className="border-t border-line px-5 py-3 text-xs text-muted">
                           {item.caption}

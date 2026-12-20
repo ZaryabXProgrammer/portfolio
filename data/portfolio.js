@@ -12,45 +12,65 @@ export const siteConfig = {
   cvPath: "/cv/Syed-Muhammad-Zaryab-Haider-Naqvi-CV.pdf",
   cvFilename: "Syed-Muhammad-Zaryab-Haider-Naqvi-CV.pdf",
   dossierStats: [
-    { label: "Academic Standing", value: "B.S. CS, NEDUET · 3.795 / 4.00 (EQF 6)" },
+    { label: "Degree Level", value: "EQF Level 6 · 132 Credit Hours" },
     { label: "Undergraduate Thesis", value: "HIPAA-Aligned Centralized Healthcare Platform" },
     { label: "Industry Role", value: "Software Engineer, Techlogix (OBDX Banking)" },
     { label: "Research Focus", value: "Application, Mobile & Network Security" },
   ],
   highlights: [
-    { metric: "3.795 / 4.00", label: "B.S. Computer Science CGPA (132 credits)" },
-    { metric: "Android & AppSec", label: "Production banking security & vulnerability auditing" },
-    { metric: "2× Runner-Up", label: "Anryton Hackathon & NEDUET WebCode" },
-    { metric: "5 Credentials", label: "Google Cybersecurity & Cisco Networking" },
+    {
+      kicker: "Academic Standing",
+      metric: "3.795 / 4.00",
+      label: "B.S. Computer Science CGPA (132 credits)",
+      href: "#academic",
+    },
+    {
+      kicker: "Production Security",
+      metric: "Android & AppSec",
+      label: "Enterprise banking security & code auditing",
+      href: "#experience",
+    },
+    {
+      kicker: "Competitions",
+      metric: "2× Runner-Up",
+      label: "Anryton Hackathon & NEDUET WebCode",
+      href: "#awards",
+    },
+    {
+      kicker: "Verified Learning",
+      metric: "6+ Credentials",
+      label: "Google Cybersecurity, Cisco & Linux",
+      href: "#academic",
+    },
   ],
 };
 
 export const aboutSection = {
   paragraphs: [
-    "I graduated with a B.S. in Computer Science from NED University of Engineering and Technology (NEDUET) and work as a Software Engineer at Techlogix Pakistan on enterprise digital banking web and mobile systems.",
-    "Building production banking software changed how I write code. When real users depend on financial software, reliability and security belong in the architecture from the start. I work on Android application security, audit enterprise codebases for vulnerabilities, and tune backend paths under heavy load.",
-    "My academic work connects software engineering with security research. For my undergraduate thesis, I built role-based access control and encryption into a centralized healthcare platform. In my network security work, I tested machine learning classifiers on imbalanced intrusion data to improve detection of rare attacks. I plan to pursue graduate study in secure software systems, mobile security, and applied network defense.",
+    "I am a Computer Science graduate from NED University of Engineering and Technology (NEDUET) working in enterprise software engineering across web and mobile systems.",
+    "Building production software changed how I think about engineering. When real people rely on a platform, reliability and security belong in the design from the start. My work focuses on maintainable architecture, application security, and keeping complex systems dependable under load.",
+    "My academic and personal projects sit where software engineering meets security. I focus on privacy-aware architecture, access control, and threat detection, and I plan to deepen this foundation through a master's in cybersecurity.",
   ],
   researchInterests: [
     {
-      title: "Mobile & Android Runtime Security",
+      title: "Mobile Application Security",
       detail:
-        "Android application security, runtime integrity defenses, mobile threat mitigation, and hardening client-server communication.",
+        "Protecting client applications, verifying runtime integrity, and securing communication between devices and servers.",
     },
     {
       title: "Application & API Security",
       detail:
-        "Threat-aware software architecture, authentication/authorization boundaries, automated vulnerability verification, and defensive remediation.",
+        "Threat-aware software design, clean authentication and authorization boundaries, and proactive vulnerability analysis.",
     },
     {
-      title: "Secure & Privacy-Preserving Systems",
+      title: "Privacy-Aware System Design",
       detail:
-        "Designing role-based access control, audit logging, and end-to-end encryption into sensitive healthcare and financial platforms.",
+        "Building access control, clear audit trails, and data protection directly into software architecture.",
     },
     {
-      title: "ML-Assisted Network Intrusion Detection",
+      title: "Applied Threat Detection",
       detail:
-        "Studying class imbalance and balancing strategies to improve detection recall on rare, high-impact network attacks.",
+        "Using data analysis and machine learning to spot unusual network behavior and rare attacks.",
     },
   ],
 };
@@ -65,9 +85,11 @@ export const experiences = [
     summary:
       "Customizing and maintaining Oracle Banking Digital Experience (OBDX) mobile and web portals for a large-scale enterprise digital banking deployment.",
     contributions: [
+      "Developed and maintained the mobile application and web portal, delivering new features, client change requests, and production fixes.",
+      "Built and debugged REST APIs and SQL/Oracle database workflows across core banking modules including payee and biller flows.",
       "Strengthened Android application security against banking threats through runtime integrity defenses, mobile threat detection, and hardened client-server transport controls.",
       "Introduced Redis caching for high-traffic endpoints to reduce database load and improve API responsiveness.",
-      "Audited enterprise application codebases for security vulnerabilities, implemented remediations, and shipped security patches to production.",
+      "Audited enterprise application codebases for security vulnerabilities, fixed them, and shipped security patches to production.",
       "Analyzed production crash reports from Google Play Console, isolated root causes, and improved mobile stability.",
     ],
     stack: [
@@ -121,7 +143,7 @@ export const experiences = [
     organization: "Neuro Computation Lab (NCL - NED)",
     location: "Karachi, Pakistan",
     period: "Mar 2024 – May 2024",
-    type: "Lab Role",
+    type: "Internship",
     summary:
       "Contributed frontend engineering improvements to the Dastaan.io React application.",
     contributions: [
@@ -187,7 +209,7 @@ export const projects = [
       "RBAC & Encryption",
     ],
     context:
-      "Fragmented paper-based medical records force patients to repeat histories across clinics and hinder timely clinical decisions. We built CareCentral as our NEDUET Final Year Project (supervised by Dr. Shariq Mahmood Khan) to centralize health records in a secure digital workflow.",
+      "Paper medical records get scattered across clinics, forcing patients to repeat their history and slowing down treatment. We built CareCentral as our NEDUET Final Year Project (supervised by Dr. Shariq Mahmood Khan) to keep patient records in one secure digital platform.",
     contribution:
       "Co-designed and engineered the platform architecture, separate doctor and patient portals, remote video consultation and e-prescription flows, and core security controls.",
     technicalApproach: [
@@ -198,7 +220,7 @@ export const projects = [
     challenges:
       "Designing an access model that keeps patient records private while allowing smooth consultation handoffs and verifiable e-prescriptions.",
     learned:
-      "Healthcare software needs privacy in the database schema before writing application code. Retrofitting RBAC, audit logs, and encryption after launch creates avoidable risk.",
+      "Healthcare software needs privacy built into the database from the start. Trying to add access control, audit logs, and encryption after launch is much harder and riskier.",
     gallery: [
       {
         src: "/images/carecentral-ui.jpg",
@@ -252,7 +274,7 @@ export const projects = [
     challenges:
       "Ensuring reliable wallet connection state handling and clear user feedback across different browser wallet providers and network states.",
     learned:
-      "In Web3 interfaces, clear transaction context and verifiable contract visibility are essential to user trust and preventing phishing confusion.",
+      "In Web3 apps, clear transaction details and visible contract addresses build user trust and help people avoid phishing scams.",
     gallery: [
       {
         src: "/images/sentinel-hero.jpg",
@@ -280,8 +302,8 @@ export const projects = [
   {
     slug: "network-intrusion-detection-unsw-nb15",
     title: "Network Intrusion Detection with ML (UNSW-NB15)",
-    category: "Academic & Security ML",
-    year: "2025",
+    category: "Security ML",
+    year: "2026",
     featured: true,
     summary:
       "Tested Logistic Regression, Random Forest, and XGBoost on the UNSW-NB15 dataset to detect network attacks and see how data balancing helps catch rare threats.",
@@ -290,7 +312,7 @@ export const projects = [
     coverImage: null,
     stack: ["Python", "Scikit-learn", "XGBoost", "UNSW-NB15", "Data Preprocessing"],
     context:
-      "Most network traffic is benign, while attacks like Shellcode and Worms make up a tiny fraction of records. Standard machine learning models miss these rare classes even when headline accuracy looks high.",
+      "Most network traffic is normal, while attacks like Shellcode and Worms make up a tiny fraction of records. Standard machine learning models often miss these rare attacks even when overall accuracy looks high.",
     contribution:
       "Built and tested a Python pipeline comparing three ML models across normal traffic and nine attack types (including DoS, Exploits, Reconnaissance, Worms, and Shellcode).",
     technicalApproach: [
@@ -326,7 +348,7 @@ export const projects = [
       "Implemented Stripe subscription billing and gated workspace access.",
     ],
     challenges:
-      "Handling sensitive third-party financial tokens and normalizing heterogeneous financial documents into consistent ratio inputs.",
+      "Handling sensitive banking tokens safely and turning different financial document formats into clean, consistent numbers for ratio calculations.",
     learned:
       "Strengthened hands-on experience with fintech API security boundaries, webhook verification, and clean data pipelines.",
     gallery: [],
@@ -358,26 +380,49 @@ export const certifications = [
     title: "Connect and Protect: Networks and Network Security",
     issuer: "Google",
     date: "Nov 2026",
+    credentialUrl:
+      "https://www.coursera.org/account/accomplishments/records/LX9Z3LQLEITZ",
   },
   {
     title: "Play It Safe: Manage Security Risks",
     issuer: "Google",
     date: "Oct 2026",
+    credentialUrl:
+      "https://www.coursera.org/account/accomplishments/records/CABXTZXV45TQ",
   },
   {
     title: "Foundations of Cybersecurity",
     issuer: "Google",
     date: "Oct 2026",
+    credentialUrl:
+      "https://coursera.org/share/e93a49ecc7784c878b168212fd609a6a",
   },
   {
     title: "Network Technician Career Path Exam",
     issuer: "Cisco",
     date: "Aug 2026",
+    credentialUrl:
+      "https://www.credly.com/badges/19486f36-ac50-4ed0-a45d-937558a8aff8",
   },
   {
     title: "Network Support and Security",
     issuer: "Cisco",
     date: "Aug 2026",
+    credentialUrl:
+      "https://www.credly.com/badges/cbfa135b-680d-4d0f-89b5-3f663fed719c",
+  },
+  {
+    title: "Linux Unhatched",
+    issuer: "Cisco",
+    date: "Jul 2026",
+    credentialUrl:
+      "https://www.credly.com/badges/680f2936-8fb5-423a-bfe1-5b31d841ff47",
+  },
+  {
+    title: "Intermediate Foundry – Ethereum & Solidity",
+    issuer: "Cyfrin Updraft",
+    date: "Jul 2025",
+    credentialUrl: "",
   },
 ];
 
@@ -431,16 +476,16 @@ export const awards = [
 
 export const participation = [
   {
-    badge: "Participant · IEEE NEDUET",
-    title: "Envision'22 — Web Development Competition",
-    organizer: "IEEE Student Branch NEDUET · in collaboration with Folio3 Software & Wavetec",
-    date: "Nov 2022",
-    note: "Participated in the university-wide web development competition held at NED University (22–25 November 2022).",
+    badge: "Fellowship · Bytewise Limited",
+    title: "Front-End Development Internship",
+    organizer: "Bytewise Limited · 3-Month Fellowship Program",
+    date: "Mar – Jun 2023",
+    note: "Completed a 3-month front-end development internship at Bytewise Limited, building responsive web interfaces and practical frontend engineering skills.",
     image: {
-      src: "/images/cert-envision22.jpg",
-      alt: "Certificate of participation in Envision'22 Web Development competition organized by IEEE Student Branch NEDUET with Folio3 and Wavetec",
-      width: 800,
-      height: 577,
+      src: "/images/cert-bytewise.jpg",
+      alt: "Bytewise Limited Certificate of Experience for 3-month Front-End Fellowship internship completed June 2023",
+      width: 1200,
+      height: 920,
     },
   },
   {
@@ -454,6 +499,19 @@ export const participation = [
       alt: "Certificate of completion for the 7-day Flutter BootCamp by Google Developer Student Club NUML Islamabad",
       width: 800,
       height: 450,
+    },
+  },
+  {
+    badge: "Participant · IEEE NEDUET",
+    title: "Envision'22 — Web Development Competition",
+    organizer: "IEEE Student Branch NEDUET · in collaboration with Folio3 Software & Wavetec",
+    date: "Nov 2022",
+    note: "Participated in the university-wide web development competition held at NED University (22–25 November 2022).",
+    image: {
+      src: "/images/cert-envision22.jpg",
+      alt: "Certificate of participation in Envision'22 Web Development competition organized by IEEE Student Branch NEDUET with Folio3 and Wavetec",
+      width: 800,
+      height: 577,
     },
   },
 ];

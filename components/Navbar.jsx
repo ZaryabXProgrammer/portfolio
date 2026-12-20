@@ -3,13 +3,15 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { siteConfig } from "../data/portfolio";
+import ThemeSwitcher from "./ThemeSwitcher";
 
 const navLinks = [
   { label: "About", href: "/#about" },
+  { label: "Security", href: "/#methodology" },
   { label: "Experience", href: "/#experience" },
+  { label: "Awards", href: "/#awards" },
   { label: "Projects", href: "/#projects" },
   { label: "Academic", href: "/#academic" },
-  { label: "Awards", href: "/#awards" },
   { label: "Contact", href: "/#contact" },
 ];
 
@@ -66,6 +68,10 @@ export default function Navbar() {
         </nav>
 
         <div className="flex items-center gap-3">
+          <div className="hidden sm:block">
+            <ThemeSwitcher />
+          </div>
+
           <a
             href={siteConfig.cvPath}
             download={siteConfig.cvFilename}

@@ -1,4 +1,5 @@
 import { siteConfig } from "../data/portfolio";
+import SecurityPosture from "./SecurityPosture";
 
 export default function Footer() {
   return (
@@ -42,6 +43,7 @@ export default function Footer() {
           >
             Download CV
           </a>
+          <SecurityPosture />
         </div>
       </div>
     </footer>

@@ -87,6 +87,16 @@ h4 {
     0 18px 40px -24px rgba(0, 0, 0, 0.75);
 }
 
+.theme-image-tint {
+  background: linear-gradient(
+    135deg,
+    rgba(var(--accent-rgb), 0.16) 0%,
+    rgba(var(--accent-rgb), 0.05) 48%,
+    rgba(var(--bg-surface-rgb), 0.45) 100%
+  );
+  transition: opacity 400ms ease;
+}
+
 ::selection {
   background-color: var(--accent);
   color: var(--bg-base);

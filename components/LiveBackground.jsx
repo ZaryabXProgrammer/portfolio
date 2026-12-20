@@ -15,10 +15,18 @@ export default function LiveBackground() {
       "(prefers-reduced-motion: reduce)"
     ).matches;
 
-    const accentRgb =
+    let accentRgb =
       getComputedStyle(document.documentElement)
         .getPropertyValue("--accent-rgb")
         .trim() || "183, 243, 74";
+
+    const handleThemeChange = () => {
+      accentRgb =
+        getComputedStyle(document.documentElement)
+          .getPropertyValue("--accent-rgb")
+          .trim() || "183, 243, 74";
+      if (prefersReducedMotion) draw();
+    };
 
     let animationFrameId;
     let width = (canvas.width = window.innerWidth);
@@ -55,6 +63,7 @@ export default function LiveBackground() {
     window.addEventListener("resize", handleResize);
     window.addEventListener("mousemove", handleMouseMove, { passive: true });
     window.addEventListener("mouseleave", handleMouseLeave);
+    window.addEventListener("portfolio-theme-change", handleThemeChange);
 
     const draw = () => {
       ctx.clearRect(0, 0, width, height);
@@ -124,6 +133,7 @@ export default function LiveBackground() {
       window.removeEventListener("resize", handleResize);
       window.removeEventListener("mousemove", handleMouseMove);
       window.removeEventListener("mouseleave", handleMouseLeave);
+      window.removeEventListener("portfolio-theme-change", handleThemeChange);
       if (animationFrameId) window.cancelAnimationFrame(animationFrameId);
     };
   }, []);

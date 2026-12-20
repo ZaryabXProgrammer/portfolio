@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import TechBadge from "./TechBadge";
 
 export default function ProjectCard({ project }) {
   return (
@@ -21,7 +22,11 @@ export default function ProjectCard({ project }) {
               />
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-graphite/55 via-transparent to-graphite/20"
+                className="theme-image-tint pointer-events-none absolute inset-0 group-hover:opacity-35"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-graphite/60 via-transparent to-graphite/20"
               />
             </div>
           </Link>
@@ -48,12 +53,7 @@ export default function ProjectCard({ project }) {
 
           <ul className="mt-5 flex flex-wrap gap-2" aria-label="Technologies used">
             {project.stack.slice(0, 6).map((tech) => (
-              <li
-                key={tech}
-                className="rounded border border-line bg-graphite px-2.5 py-1 font-mono text-xs text-muted"
-              >
-                {tech}
-              </li>
+              <TechBadge key={tech} name={tech} size="sm" />
             ))}
           </ul>
         </div>
