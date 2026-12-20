@@ -72,7 +72,7 @@ export default async function HomePage() {
                 <div className="mt-10 flex flex-wrap items-center gap-4">
                   <a
                     href="#projects"
-                    className="inline-flex items-center gap-2 rounded-lg bg-lime-accent px-7 py-3.5 text-[15px] font-semibold text-graphite transition-colors hover:bg-lime-soft"
+                    className="inline-flex items-center gap-2 rounded-lg bg-lime-accent px-7 py-3.5 text-[15px] font-semibold text-btn-ink transition-colors hover:opacity-90"
                   >
                     <span>Explore projects</span>
                   </a>
@@ -231,11 +231,11 @@ export default async function HomePage() {
           </div>
         </section>
 
-        {/* About & Cybersecurity Direction */}
+        {/* Background & Focus */}
         <section id="about" className="scroll-mt-20 border-b border-line/80">
           <MotionReveal className="w-full px-6 py-20 sm:px-10 md:py-28 lg:px-16 xl:px-24">
             <h2 className="font-display text-4xl font-medium text-ink sm:text-5xl">
-              About &amp; Security Direction
+              Background &amp; Focus
             </h2>
 
             <div className="mt-12 grid gap-12 lg:grid-cols-12">
@@ -247,53 +247,29 @@ export default async function HomePage() {
                 ))}
               </div>
 
-              <div className="lg:col-span-6">
-                <h3 className="text-base font-semibold text-ink">
+              <div className="lg:col-span-6 lg:border-l lg:border-line/70 lg:pl-12">
+                <h3 className="font-mono text-xs font-medium text-lime-accent">
                   Research &amp; Study Interests
                 </h3>
-                <ul className="mt-4 grid gap-4 sm:grid-cols-2">
-                  {aboutSection.researchInterests.map((interest, idx) => (
-                    <li
+                <dl className="mt-4 divide-y divide-line/80 border-t border-b border-line/80">
+                  {aboutSection.researchInterests.map((interest) => (
+                    <div
                       key={interest.title}
-                      className="glass-panel glass-panel-hover group rounded-xl p-6"
+                      className="group py-5 transition-all duration-200 hover:pl-2"
                     >
-                      <span
-                        aria-hidden="true"
-                        className="flex h-9 w-9 items-center justify-center rounded-lg border border-lime-accent/25 bg-graphite/90 text-lime-accent transition-colors group-hover:border-lime-accent/60"
-                      >
-                        {idx === 0 && (
-                          <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-                            <rect x="5" y="2" width="14" height="20" rx="2" />
-                            <line x1="12" y1="18" x2="12.01" y2="18" />
-                          </svg>
-                        )}
-                        {idx === 1 && (
-                          <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
-                            <path d="m9 12 2 2 4-4" />
-                          </svg>
-                        )}
-                        {idx === 2 && (
-                          <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-                            <rect x="3" y="11" width="18" height="11" rx="2" />
-                            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                          </svg>
-                        )}
-                        {idx === 3 && (
-                          <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
-                          </svg>
-                        )}
-                      </span>
-                      <p className="mt-4 text-base font-semibold text-ink">
+                      <dt className="flex items-center gap-3 text-lg font-semibold text-ink transition-colors group-hover:text-lime-accent">
+                        <span
+                          aria-hidden="true"
+                          className="h-1.5 w-1.5 shrink-0 rounded-full bg-lime-accent/70 transition-transform duration-200 group-hover:scale-125"
+                        />
                         {interest.title}
-                      </p>
-                      <p className="mt-2 text-sm leading-relaxed text-muted">
+                      </dt>
+                      <dd className="mt-1.5 pl-4.5 text-[15px] leading-relaxed text-muted">
                         {interest.detail}
-                      </p>
-                    </li>
+                      </dd>
+                    </div>
                   ))}
-                </ul>
+                </dl>
               </div>
             </div>
           </MotionReveal>
@@ -692,7 +668,7 @@ export default async function HomePage() {
                 <div className="flex flex-col gap-3 lg:col-span-5">
                   <a
                     href={`mailto:${siteConfig.email}`}
-                    className="inline-flex items-center justify-between rounded-xl bg-lime-accent px-6 py-4 text-[15px] font-semibold text-graphite transition-colors hover:bg-lime-soft"
+                    className="inline-flex items-center justify-between rounded-xl bg-lime-accent px-6 py-4 text-[15px] font-semibold text-btn-ink transition-opacity hover:opacity-90"
                   >
                     <span>{siteConfig.email}</span>
                     <svg

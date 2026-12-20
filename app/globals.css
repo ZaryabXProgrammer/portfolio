@@ -12,6 +12,7 @@
   --accent: #42D6C5;
   --accent-soft: #A5F3E8;
   --accent-rgb: 66, 214, 197;
+  --btn-text: #121412;
   --text-primary: #F0F4F7;
   --text-muted: #9BAAB5;
   --border-subtle: #354653;
@@ -23,6 +24,7 @@
   --color-charcoal-light: var(--bg-surface-elevated);
   --color-lime-accent: var(--accent);
   --color-lime-soft: var(--accent-soft);
+  --color-btn-ink: var(--btn-text);
   --color-ink: var(--text-primary);
   --color-muted: var(--text-muted);
   --color-line: var(--border-subtle);
@@ -95,6 +97,38 @@ h4 {
     rgba(var(--bg-surface-rgb), 0.45) 100%
   );
   transition: opacity 400ms ease;
+}
+
+/* Clean Light Mode surface overrides */
+html[data-mode="light"] .bg-dot-grid {
+  background-image: radial-gradient(
+    rgba(20, 24, 20, 0.16) 1px,
+    transparent 1px
+  );
+}
+
+html[data-mode="light"] .glass-panel {
+  background: rgba(var(--bg-surface-rgb), 0.88);
+  border: 1px solid var(--border-subtle);
+  box-shadow:
+    0 1px 2px rgba(15, 23, 18, 0.04),
+    0 12px 30px -22px rgba(15, 23, 18, 0.14);
+}
+
+html[data-mode="light"] .glass-panel-hover:hover {
+  border-color: rgba(var(--accent-rgb), 0.45);
+  box-shadow:
+    0 2px 6px rgba(15, 23, 18, 0.06),
+    0 18px 36px -22px rgba(15, 23, 18, 0.18);
+}
+
+html[data-mode="light"] .theme-image-tint {
+  background: linear-gradient(
+    135deg,
+    rgba(var(--accent-rgb), 0.08) 0%,
+    rgba(var(--accent-rgb), 0.02) 55%,
+    transparent 100%
+  );
 }
 
 ::selection {

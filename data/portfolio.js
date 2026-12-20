@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Syed Muhammad Zaryab Haider Naqvi",
   shortName: "Zaryab Haider",
   initials: "ZH",
-  headline: "Building software. Closing the gaps attackers use.",
+  headline: "I build software. I question its security.",
   descriptor:
     "Software Engineer and Computer Science graduate working across enterprise digital banking, Android application security, vulnerability testing, and secure software design.",
   location: "Karachi, Pakistan",
@@ -15,7 +15,7 @@ export const siteConfig = {
     { label: "Degree Level", value: "EQF Level 6 · 132 Credit Hours" },
     { label: "Undergraduate Thesis", value: "HIPAA-Aligned Centralized Healthcare Platform" },
     { label: "Industry Role", value: "Software Engineer, Techlogix (OBDX Banking)" },
-    { label: "Research Focus", value: "Application, Mobile & Network Security" },
+    { label: "Research Focus", value: "System Security, Privacy & Assurance" },
   ],
   highlights: [
     {
@@ -53,24 +53,24 @@ export const aboutSection = {
   ],
   researchInterests: [
     {
-      title: "Mobile Application Security",
+      title: "System & Software Security",
       detail:
-        "Protecting client applications, verifying runtime integrity, and securing communication between devices and servers.",
+        "Secure software development lifecycles, mobile and web resilience, and defending production applications against real-world attacks.",
     },
     {
-      title: "Application & API Security",
+      title: "eHealth Security & Data Privacy",
       detail:
-        "Threat-aware software design, clean authentication and authorization boundaries, and proactive vulnerability analysis.",
+        "Privacy-enhancing design, role-based access control, audit trails, and protecting sensitive data in healthcare and financial platforms.",
     },
     {
-      title: "Privacy-Aware System Design",
+      title: "Network Security & Dependability",
       detail:
-        "Building access control, clear audit trails, and data protection directly into software architecture.",
+        "Protecting networked services, analyzing unusual traffic patterns, and using machine learning to spot rare network intrusions.",
     },
     {
-      title: "Applied Threat Detection",
+      title: "Cybersecurity Assurance & Risk",
       detail:
-        "Using data analysis and machine learning to spot unusual network behavior and rare attacks.",
+        "Security testing, vulnerability verification, and practical risk management across critical digital services.",
     },
   ],
 };

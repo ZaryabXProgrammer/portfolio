@@ -54,9 +54,9 @@ export default function ProjectsSection({ projects }) {
                   type="button"
                   aria-pressed={isActive}
                   onClick={() => setActiveFilter(f.id)}
-                  className={`relative rounded-md px-4 py-2 text-sm font-medium transition-colors ${
+                  className={`relative cursor-pointer rounded-md px-4 py-2 text-sm font-medium transition-colors ${
                     isActive
-                      ? "text-graphite"
+                      ? "text-btn-ink"
                       : "border border-line bg-charcoal/70 text-muted hover:border-muted/60 hover:text-ink"
                   }`}
                 >

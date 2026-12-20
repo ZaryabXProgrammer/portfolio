@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { motion, useScroll, useSpring } from "framer-motion";
 import { siteConfig } from "../data/portfolio";
 import ThemeSwitcher from "./ThemeSwitcher";
 
@@ -17,6 +18,12 @@ const navLinks = [
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, {
+    stiffness: 180,
+    damping: 30,
+    restDelta: 0.001,
+  });
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -79,7 +86,7 @@ export default function Navbar() {
           <a
             href={siteConfig.cvPath}
             download={siteConfig.cvFilename}
-            className="inline-flex items-center gap-2 rounded-md border border-lime-accent/40 bg-charcoal px-4 py-2 text-sm font-medium text-lime-soft transition-colors hover:border-lime-accent hover:bg-lime-accent hover:text-graphite"
+            className="inline-flex items-center gap-2 rounded-md border border-lime-accent/40 bg-charcoal px-4 py-2 text-sm font-medium text-lime-soft transition-colors hover:border-lime-accent hover:bg-lime-accent hover:text-btn-ink"
           >
             <svg
               aria-hidden="true"
@@ -154,6 +161,13 @@ export default function Navbar() {
           </ul>
         </nav>
       )}
+
+      {/* Spring-smoothed reading progress hairline */}
+      <motion.div
+        aria-hidden="true"
+        style={{ scaleX }}
+        className="pointer-events-none absolute right-0 bottom-0 left-0 h-[2px] origin-left bg-lime-accent/85"
+      />
     </header>
   );
 }

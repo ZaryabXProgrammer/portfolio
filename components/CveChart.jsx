@@ -83,9 +83,9 @@ export default function CveChart({ data }) {
                 setView("nvd");
                 setHoveredIdx(null);
               }}
-              className={`relative rounded-md px-4 py-2 text-sm font-medium transition-colors ${
+              className={`relative cursor-pointer rounded-md px-4 py-2 text-sm font-medium transition-colors ${
                 view === "nvd"
-                  ? "text-graphite"
+                  ? "text-btn-ink"
                   : "border border-line bg-charcoal/70 text-muted hover:border-muted/60 hover:text-ink"
               }`}
             >
@@ -105,9 +105,9 @@ export default function CveChart({ data }) {
                 setView("kev");
                 setHoveredIdx(null);
               }}
-              className={`relative rounded-md px-4 py-2 text-sm font-medium transition-colors ${
+              className={`relative cursor-pointer rounded-md px-4 py-2 text-sm font-medium transition-colors ${
                 view === "kev"
-                  ? "text-graphite"
+                  ? "text-btn-ink"
                   : "border border-line bg-charcoal/70 text-muted hover:border-muted/60 hover:text-ink"
               }`}
             >

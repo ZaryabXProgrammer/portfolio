@@ -44,7 +44,7 @@ export const metadata = {
   openGraph: {
     title: "Syed Muhammad Zaryab Haider Naqvi — Software Engineer",
     description:
-      "Building software. Closing the gaps attackers use. Academic and professional portfolio covering enterprise digital banking, application security, and software engineering.",
+      "I build software. I question its security. Academic and professional portfolio covering enterprise digital banking, application security, and software engineering.",
     type: "website",
     locale: "en_US",
   },
