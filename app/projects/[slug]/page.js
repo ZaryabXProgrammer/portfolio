@@ -33,7 +33,7 @@ export default async function ProjectDetailPage({ params }) {
       <Navbar />
 
       <main id="main-content" className="flex-1">
-        <article className="mx-auto w-full max-w-[1440px] px-6 py-14 sm:px-10 md:py-20 lg:px-14 xl:px-20">
+        <article className="w-full px-6 py-14 sm:px-10 md:py-20 lg:px-16 xl:px-24">
           <Link
             href="/#projects"
             className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-lime-accent"
@@ -58,7 +58,7 @@ export default async function ProjectDetailPage({ params }) {
               <span>{project.year}</span>
             </div>
 
-            <h1 className="mt-3 text-4xl font-medium leading-tight text-ink sm:text-5xl">
+            <h1 className="font-display mt-3 text-4xl font-medium leading-tight text-ink sm:text-5xl lg:text-6xl">
               {project.title}
             </h1>
 

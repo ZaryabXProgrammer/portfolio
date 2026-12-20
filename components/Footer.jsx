@@ -2,8 +2,8 @@ import { siteConfig } from "../data/portfolio";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-line bg-graphite">
-      <div className="mx-auto flex w-full max-w-[1680px] flex-col gap-4 px-6 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-10 lg:px-14 xl:px-20">
+    <footer className="border-t border-line/80 bg-graphite/75 backdrop-blur-md">
+      <div className="flex w-full flex-col gap-4 px-6 py-10 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-10 lg:px-16 xl:px-24">
         <div>
           <p className="font-medium text-ink">{siteConfig.name}</p>
           <p className="mt-0.5 text-xs text-muted">

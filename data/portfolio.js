@@ -28,14 +28,14 @@ export const siteConfig = {
 export const aboutSection = {
   paragraphs: [
     "I hold a Bachelor of Science in Computer Science from NED University of Engineering and Technology (NEDUET), graduating with a 3.795/4.00 CGPA, and currently work as a Software Engineer at Techlogix Pakistan on enterprise digital banking web and mobile systems.",
-    "Building production financial software sharpened my focus on security engineering. Investigating Android banking Trojan vectors, implementing native-layer integrity checks and SSL pinning, auditing enterprise codebases for vulnerabilities, and introducing Redis caching for high-traffic services demonstrated how software architecture directly governs both resilience and user trust.",
+    "Working on production financial software reshaped how I approach engineering. When systems support real-world financial workflows, reliability and security cannot be afterthoughts. Addressing Android application security challenges, auditing enterprise codebases for risk, and improving backend resilience under load showed me firsthand how architectural decisions govern both performance and user trust.",
     "My academic and technical work sits at the intersection of software engineering and cybersecurity—from designing RBAC and encryption controls in my undergraduate healthcare thesis to evaluating machine learning classifiers on imbalanced network intrusion datasets. I am actively expanding this foundation toward graduate-level research in secure software systems, mobile security, and applied network defense.",
   ],
   researchInterests: [
     {
       title: "Mobile & Android Runtime Security",
       detail:
-        "Native-layer hardening, anti-Trojan detection (accessibility abuse, remote access tools, unlocked bootloaders), and robust certificate pinning.",
+        "Android application security, runtime integrity defenses, mobile threat mitigation, and hardening client-server communication.",
     },
     {
       title: "Application & API Security",
@@ -65,7 +65,7 @@ export const experiences = [
     summary:
       "Customizing and maintaining Oracle Banking Digital Experience (OBDX) mobile and web portals for a large-scale enterprise digital banking deployment.",
     contributions: [
-      "Strengthened Android application security against banking Trojans by implementing native-layer checks for remote access tools, backdoors, unlocked bootloaders, and suspicious accessibility services, alongside an improved SSL pinning mechanism.",
+      "Strengthened Android application security against banking threats through runtime integrity defenses, mobile threat detection, and hardened client-server transport controls.",
       "Introduced Redis caching for frequently accessed endpoints to reduce database load and improve API responsiveness.",
       "Audited enterprise application codebases for security vulnerabilities, implemented remediations, and shipped security patches to production.",
       "Analyzed production crash telemetry from Google Play Console to isolate root causes and significantly improve mobile stability.",
@@ -284,24 +284,24 @@ export const projects = [
     year: "2025",
     featured: true,
     summary:
-      "Comparative evaluation of Logistic Regression, Random Forest, and XGBoost on the UNSW-NB15 dataset with a focus on class imbalance and rare attack detection.",
+      "Tested Logistic Regression, Random Forest, and XGBoost on the UNSW-NB15 dataset to detect network attacks and see how data balancing helps catch rare threats.",
     repoUrl: "",
     liveUrl: "",
     coverImage: null,
     stack: ["Python", "Scikit-learn", "XGBoost", "UNSW-NB15", "Data Preprocessing"],
     context:
-      "Network intrusion datasets are heavily skewed toward normal traffic and high-volume attacks, causing naive classifiers to miss rare, high-impact intrusions such as Shellcode and Worms.",
+      "Most network traffic is normal, while serious attacks like Shellcode and Worms appear far less often. Because of this imbalance, standard machine learning models often miss rare attacks even when their overall accuracy looks high.",
     contribution:
-      "Built an experimental pipeline comparing classical and ensemble ML classifiers across normal traffic and nine distinct attack categories (including DoS, Exploits, Reconnaissance, Worms, and Shellcode).",
+      "Built and tested a Python pipeline comparing three ML models across normal traffic and nine attack types (including DoS, Exploits, Reconnaissance, Worms, and Shellcode).",
     technicalApproach: [
-      "Evaluated Logistic Regression, Random Forest, and XGBoost on multi-class traffic classification.",
-      "Analyzed how class imbalance distorts overall accuracy metrics while masking poor recall on minority attack classes.",
-      "Tested data-balancing strategies to measure their direct impact on detecting rare intrusion categories.",
+      "Trained and compared Logistic Regression, Random Forest, and XGBoost on multi-class network traffic.",
+      "Measured how uneven class sizes hide poor detection on rare attack types.",
+      "Applied data-balancing methods to see how much they improve detection of minority attacks.",
     ],
     challenges:
-      "Improving recall on minority classes like Shellcode and Worms without inflating false-positive rates on benign traffic.",
+      "Catching rare attacks like Shellcode and Worms without triggering too many false alarms on normal traffic.",
     learned:
-      "In security ML, macro-averaged recall and per-class confusion matrices matter far more than headline accuracy.",
+      "In security machine learning, overall accuracy can be misleading—tracking per-attack recall is what actually shows whether a model catches real threats.",
     gallery: [],
   },
   {

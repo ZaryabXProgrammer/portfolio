@@ -17,24 +17,24 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-graphite/90 backdrop-blur-md">
-      <div className="mx-auto flex h-16 w-full max-w-[1680px] items-center justify-between px-6 sm:px-10 lg:px-14 xl:px-20">
+    <header className="sticky top-0 z-40 border-b border-line/80 bg-graphite/75 backdrop-blur-md">
+      <div className="flex h-20 w-full items-center justify-between px-6 sm:px-10 lg:px-16 xl:px-24">
         <Link
           href="/"
-          className="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-ink transition-colors hover:text-lime-soft"
+          className="flex items-center gap-3 text-base font-semibold tracking-tight text-ink transition-colors hover:text-lime-soft"
         >
-          <span className="flex h-7 w-7 items-center justify-center rounded border border-line bg-charcoal font-mono text-xs font-medium text-lime-accent">
+          <span className="flex h-8 w-8 items-center justify-center rounded border border-line bg-charcoal font-mono text-xs font-medium text-lime-accent">
             {siteConfig.initials}
           </span>
           <span className="hidden sm:inline">{siteConfig.shortName}</span>
         </Link>
 
-        <nav aria-label="Primary" className="hidden items-center gap-6 md:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm text-muted transition-colors hover:text-ink"
+              className="text-[15px] text-muted transition-colors hover:text-ink"
             >
               {link.label}
             </Link>
@@ -45,7 +45,7 @@ export default function Navbar() {
           <a
             href={siteConfig.cvPath}
             download={siteConfig.cvFilename}
-            className="inline-flex items-center gap-1.5 rounded-md border border-lime-accent/40 bg-charcoal px-3 py-1.5 text-xs font-medium text-lime-soft transition-colors hover:border-lime-accent hover:bg-lime-accent hover:text-graphite"
+            className="inline-flex items-center gap-2 rounded-md border border-lime-accent/40 bg-charcoal px-4 py-2 text-sm font-medium text-lime-soft transition-colors hover:border-lime-accent hover:bg-lime-accent hover:text-graphite"
           >
             <svg
               aria-hidden="true"

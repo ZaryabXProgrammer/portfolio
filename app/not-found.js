@@ -6,9 +6,9 @@ export default function NotFound() {
   return (
     <div className="flex min-h-screen flex-col">
       <Navbar />
-      <main className="mx-auto flex w-full max-w-[1680px] flex-1 flex-col items-start justify-center px-6 py-24 sm:px-10 lg:px-14 xl:px-20">
+      <main className="flex w-full flex-1 flex-col items-start justify-center px-6 py-24 sm:px-10 lg:px-16 xl:px-24">
         <p className="font-mono text-sm text-lime-accent">404</p>
-        <h1 className="mt-2 text-4xl font-medium text-ink sm:text-5xl">
+        <h1 className="font-display mt-2 text-4xl font-medium text-ink sm:text-5xl">
           Page not found
         </h1>
         <p className="mt-3 max-w-md text-sm leading-relaxed text-muted">

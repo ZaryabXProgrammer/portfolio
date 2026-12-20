@@ -3,32 +3,33 @@ import Link from "next/link";
 
 export default function ProjectCard({ project }) {
   return (
-    <article className="flex flex-col justify-between overflow-hidden rounded-lg border border-line bg-charcoal transition-colors hover:border-muted/60">
+    <article className="glass-panel glass-panel-hover group flex flex-col justify-between overflow-hidden rounded-xl">
       <div>
         {project.coverImage && (
           <Link
             href={`/projects/${project.slug}`}
-            className="block overflow-hidden border-b border-line bg-graphite"
+            className="block overflow-hidden border-b border-line/70 bg-graphite/80"
           >
-            <div className="relative aspect-[16/9] w-full">
+            <div className="relative aspect-[16/9] w-full overflow-hidden">
               <Image
                 src={project.coverImage.src}
                 alt={project.coverImage.alt}
                 fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className="object-cover object-top"
+                quality={92}
+                sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
               />
             </div>
           </Link>
         )}
 
-        <div className="p-6">
+        <div className="p-7">
           <div className="flex items-center justify-between gap-3 text-xs text-muted">
             <span className="font-mono text-lime-soft">{project.category}</span>
             <span className="font-mono">{project.year}</span>
           </div>
 
-          <h3 className="mt-2.5 text-lg font-semibold leading-snug text-ink">
+          <h3 className="mt-3 text-xl font-semibold leading-snug text-ink">
             <Link
               href={`/projects/${project.slug}`}
               className="transition-colors hover:text-lime-accent"
@@ -37,15 +38,15 @@ export default function ProjectCard({ project }) {
             </Link>
           </h3>
 
-          <p className="mt-2.5 text-sm leading-relaxed text-muted">
+          <p className="mt-3 text-[15px] leading-relaxed text-muted">
             {project.summary}
           </p>
 
-          <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Technologies used">
+          <ul className="mt-5 flex flex-wrap gap-2" aria-label="Technologies used">
             {project.stack.slice(0, 6).map((tech) => (
               <li
                 key={tech}
-                className="rounded border border-line bg-graphite px-2 py-0.5 font-mono text-[11px] text-muted"
+                className="rounded border border-line bg-graphite px-2.5 py-1 font-mono text-xs text-muted"
               >
                 {tech}
               </li>
@@ -54,7 +55,7 @@ export default function ProjectCard({ project }) {
         </div>
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line px-6 py-3.5 text-xs">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line px-7 py-4 text-sm">
         <Link
           href={`/projects/${project.slug}`}
           className="font-medium text-lime-accent transition-colors hover:text-lime-soft"

@@ -1,4 +1,5 @@
 import { Newsreader, Manrope, JetBrains_Mono } from "next/font/google";
+import LiveBackground from "../components/LiveBackground";
 import "./globals.css";
 
 const newsreader = Newsreader({
@@ -58,7 +59,8 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${newsreader.variable} ${manrope.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-graphite text-ink selection:bg-lime-accent selection:text-graphite">
+      <body className="relative min-h-full text-ink selection:bg-lime-accent selection:text-graphite">
+        <LiveBackground />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-md focus:bg-lime-accent focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-graphite"
