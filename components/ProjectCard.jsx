@@ -8,16 +8,20 @@ export default function ProjectCard({ project }) {
         {project.coverImage && (
           <Link
             href={`/projects/${project.slug}`}
-            className="block overflow-hidden border-b border-line/70 bg-graphite/80"
+            className="block overflow-hidden border-b border-line/70 bg-[#0d100e]"
           >
-            <div className="relative aspect-[16/9] w-full overflow-hidden">
+            <div className="relative aspect-[16/9] w-full overflow-hidden p-2">
               <Image
                 src={project.coverImage.src}
                 alt={project.coverImage.alt}
                 fill
                 quality={92}
                 sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                className="object-contain p-2 brightness-[0.84] contrast-[1.03] saturate-[0.88] transition-all duration-500 group-hover:scale-[1.02] group-hover:brightness-[0.95] group-hover:saturate-100"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-graphite/55 via-transparent to-graphite/20"
               />
             </div>
           </Link>
