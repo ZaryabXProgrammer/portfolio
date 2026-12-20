@@ -25,12 +25,23 @@ export default function SectionNavigator() {
     if (elements.length === 0) return;
 
     const handleScroll = () => {
-      const scrollPos = window.scrollY + window.innerHeight * 0.32;
+      const atBottom =
+        window.scrollY + window.innerHeight >=
+        document.documentElement.scrollHeight - 48;
+      if (atBottom) {
+        setActiveIndex(SECTIONS.length - 1);
+        return;
+      }
+
+      const scrollPos = window.scrollY + window.innerHeight * 0.3;
       let current = 0;
       for (let i = 0; i < SECTIONS.length; i++) {
         const el = document.getElementById(SECTIONS[i].id);
-        if (el && el.offsetTop <= scrollPos) {
-          current = i;
+        if (el) {
+          const top = el.getBoundingClientRect().top + window.scrollY;
+          if (top <= scrollPos) {
+            current = i;
+          }
         }
       }
       setActiveIndex(current);

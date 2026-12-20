@@ -24,7 +24,7 @@ export const siteConfig = {
     {
       kicker: "Academic Standing",
       metric: "3.795 / 4.00",
-      label: "B.Sc. Computer Science CGPA (132 credits)",
+      label: "B.Sc. Computer Science CGPA",
       href: "#academic",
     },
     {

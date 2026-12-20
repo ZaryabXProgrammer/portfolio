@@ -57,8 +57,8 @@ export default async function HomePage() {
             <div className="absolute inset-0 bg-gradient-to-t from-graphite/85 via-transparent to-graphite/35" />
           </ParallaxBackdrop>
 
-          <div className="relative z-10 flex min-h-[82vh] w-full flex-col justify-between">
-            <div className="grid w-full flex-1 items-center gap-12 px-6 py-20 sm:px-10 lg:grid-cols-12 lg:px-16 lg:py-24 xl:px-24">
+          <div className="relative z-10 flex min-h-[calc(100vh-5rem)] w-full flex-col justify-between">
+            <div className="grid w-full flex-1 items-center gap-10 px-6 py-10 sm:px-10 lg:grid-cols-12 lg:px-16 lg:py-10 xl:px-24">
               <div className="lg:col-span-7 xl:col-span-8">
                 <p className="font-mono text-sm text-lime-soft">
                   {siteConfig.name} · {siteConfig.location}
@@ -136,7 +136,7 @@ export default async function HomePage() {
                 />
 
                 {/* Editorial Portrait */}
-                <div className="group relative aspect-[4/3] w-full overflow-hidden border-b border-line/70 bg-graphite">
+                <div className="group relative aspect-[16/10] w-full overflow-hidden border-b border-line/70 bg-graphite">
                   <Image
                     src="/images/zaryab-portrait.jpg"
                     alt="Graduation portrait of Syed Muhammad Zaryab Haider Naqvi, B.Sc. Computer Science, NEDUET"
@@ -164,17 +164,17 @@ export default async function HomePage() {
                   </div>
                 </div>
 
-                <div className="p-7">
+                <div className="p-5 sm:p-6">
                   <dl className="divide-y divide-line/70">
                     {siteConfig.dossierStats.map((item) => (
                       <div
                         key={item.label}
-                        className="flex flex-col gap-1 py-3.5 first:pt-0 last:pb-0"
+                        className="flex flex-col gap-0.5 py-2.5 first:pt-0 last:pb-0"
                       >
-                        <dt className="font-mono text-xs text-muted">
+                        <dt className="font-mono text-[11px] text-muted">
                           {item.label}
                         </dt>
-                        <dd className="text-[15px] font-medium text-ink">
+                        <dd className="text-sm font-medium text-ink">
                           {item.value}
                         </dd>
                       </div>
@@ -192,7 +192,7 @@ export default async function HomePage() {
                   <a
                     key={item.label}
                     href={item.href}
-                    className="group relative flex flex-col justify-between border-line/70 px-6 py-6 transition-colors hover:bg-charcoal-light/45 sm:px-8 sm:py-7 [&:nth-child(even)]:border-l [&:nth-child(n+3)]:border-t sm:[&:nth-child(n+2)]:border-l sm:[&:nth-child(n+3)]:border-t-0"
+                    className="group relative flex flex-col justify-between border-line/70 px-6 py-4 transition-colors hover:bg-charcoal-light/45 sm:px-8 sm:py-5 [&:nth-child(even)]:border-l [&:nth-child(n+3)]:border-t sm:[&:nth-child(n+2)]:border-l sm:[&:nth-child(n+3)]:border-t-0"
                   >
                     <span
                       aria-hidden="true"
