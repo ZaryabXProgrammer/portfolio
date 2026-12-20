@@ -2,9 +2,9 @@ export const siteConfig = {
   name: "Syed Muhammad Zaryab Haider Naqvi",
   shortName: "Zaryab Haider",
   initials: "ZH",
-  headline: "Engineering software. Securing it against threats.",
+  headline: "Building software. Closing the gaps attackers use.",
   descriptor:
-    "Software Engineer and Computer Science graduate focused on enterprise digital banking, Android application security, and resilient software architecture.",
+    "Software Engineer and Computer Science graduate working across enterprise digital banking, Android application security, vulnerability testing, and secure software design.",
   location: "Karachi, Pakistan",
   email: "zaryabhaider88@gmail.com",
   github: "https://github.com/ZaryabXProgrammer",

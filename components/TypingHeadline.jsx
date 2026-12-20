@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 
-const LINE_ONE = "Engineering software.";
-const LINE_TWO = "Securing it against threats.";
+const LINE_ONE = "Building software.";
+const LINE_TWO = "Closing the gaps attackers use.";
 const TOTAL_CHARS = LINE_ONE.length + LINE_TWO.length;
 
 export default function TypingHeadline() {

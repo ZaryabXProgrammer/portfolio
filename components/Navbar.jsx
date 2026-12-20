@@ -10,8 +10,8 @@ const navLinks = [
   { label: "Security", href: "/#methodology" },
   { label: "Experience", href: "/#experience" },
   { label: "Awards", href: "/#awards" },
-  { label: "Projects", href: "/#projects" },
   { label: "Academic", href: "/#academic" },
+  { label: "Projects", href: "/#projects" },
   { label: "Contact", href: "/#contact" },
 ];
 
@@ -32,11 +32,11 @@ export default function Navbar() {
       <div className="flex h-20 w-full items-center justify-between px-6 sm:px-10 lg:px-16 xl:px-24">
         <Link
           href="/"
-          className="flex items-center gap-3 text-base font-semibold tracking-tight text-ink transition-colors hover:text-lime-soft"
+          className="group flex items-center gap-3 text-base font-semibold tracking-tight text-ink transition-colors hover:text-lime-soft"
         >
           <span
             aria-hidden="true"
-            className="flex h-9 w-9 items-center justify-center rounded-md border border-lime-accent/35 bg-charcoal text-lime-accent shadow-[0_0_16px_rgba(var(--accent-rgb),0.14)]"
+            className="flex h-9 w-9 items-center justify-center rounded-md border border-lime-accent/35 bg-charcoal text-lime-accent shadow-[0_0_16px_rgba(var(--accent-rgb),0.14)] transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-105 group-hover:border-lime-accent"
           >
             <svg
               className="h-4 w-4"
@@ -60,9 +60,13 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-[15px] text-muted transition-colors hover:text-ink"
+              className="group relative py-1 text-[15px] text-muted transition-colors duration-200 hover:text-ink"
             >
-              {link.label}
+              <span>{link.label}</span>
+              <span
+                aria-hidden="true"
+                className="absolute right-0 -bottom-0.5 left-0 h-[2px] origin-left scale-x-0 rounded-full bg-lime-accent transition-transform duration-300 ease-out group-hover:scale-x-100"
+              />
             </Link>
           ))}
         </nav>
