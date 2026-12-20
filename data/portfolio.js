@@ -423,6 +423,7 @@ export const awards = [
 
 export const participation = [
   {
+    badge: "Participant · IEEE NEDUET",
     title: "Envision'22 — Web Development Competition",
     organizer: "IEEE Student Branch NEDUET · in collaboration with Folio3 Software & Wavetec",
     date: "Nov 2022",
@@ -432,6 +433,19 @@ export const participation = [
       alt: "Certificate of participation in Envision'22 Web Development competition organized by IEEE Student Branch NEDUET with Folio3 and Wavetec",
       width: 800,
       height: 577,
+    },
+  },
+  {
+    badge: "Completion · Google Developer Student Clubs",
+    title: "7-Day Flutter BootCamp",
+    organizer: "Google Developer Student Club (GDSC) · NUML, Islamabad",
+    date: "Mar 2023",
+    note: "Completed a week-long intensive Flutter bootcamp hosted by Google Developer Student Club - NUML (arranged by Humair Shoukat), building cross-platform mobile apps and responsive UI with Flutter.",
+    image: {
+      src: "/images/cert-flutter-bootcamp.jpg",
+      alt: "Certificate of completion for the 7-day Flutter BootCamp by Google Developer Student Club NUML Islamabad",
+      width: 800,
+      height: 450,
     },
   },
 ];

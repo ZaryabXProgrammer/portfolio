@@ -426,29 +426,30 @@ export default function HomePage() {
             {participation.length > 0 && (
               <div className="mt-12 border-t border-line/70 pt-8">
                 <h3 className="text-base font-semibold text-ink">
-                  Competition Participation &amp; IEEE Activities
+                  Competition Participation &amp; Community Activities
                 </h3>
-                <div className="mt-4 space-y-4">
+                <div className="mt-5 grid gap-5 lg:grid-cols-2">
                   {participation.map((item) => (
                     <article
                       key={item.title}
-                      className="glass-panel flex flex-col gap-6 rounded-xl p-5 sm:flex-row sm:items-center"
+                      className="glass-panel glass-panel-hover flex flex-col gap-5 rounded-xl p-5 sm:flex-row sm:items-center"
                     >
                       {item.image && (
-                        <div className="relative aspect-[800/577] w-full shrink-0 overflow-hidden rounded-lg border border-line bg-graphite sm:w-52">
+                        <div className="relative aspect-[16/11] w-full shrink-0 overflow-hidden rounded-lg border border-line bg-[#0d100e] sm:w-48">
                           <Image
                             src={item.image.src}
                             alt={item.image.alt}
                             fill
-                            sizes="(max-width: 640px) 100vw, 208px"
-                            className="object-cover"
+                            quality={92}
+                            sizes="(max-width: 640px) 100vw, 192px"
+                            className="object-contain p-1 brightness-[0.88] transition-all duration-300 hover:brightness-100"
                           />
                         </div>
                       )}
                       <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                          <span className="font-mono text-muted">
-                            Participant · IEEE NEDUET
+                          <span className="font-mono text-lime-soft/80">
+                            {item.badge}
                           </span>
                           <span className="font-mono text-muted">{item.date}</span>
                         </div>
