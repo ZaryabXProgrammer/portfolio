@@ -448,7 +448,7 @@ export const awards = [
   {
     title: "Runner-up — Anryton Blockchain Hackathon",
     issuer: "Anryton & NIC Karachi",
-    date: "Feb 2024",
+    date: "March 2025",
     highlight: "2nd Place · PKR 300,000 Prize",
     description:
       "Built a high-volume decentralized Web3 game on the Anryton mainnet supporting concurrent player interactions, placing 2nd.",
