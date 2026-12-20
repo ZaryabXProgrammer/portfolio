@@ -12,16 +12,19 @@ export const siteConfig = {
   cvPath: "/cv/Syed-Muhammad-Zaryab-Haider-Naqvi-CV.pdf",
   cvFilename: "Syed-Muhammad-Zaryab-Haider-Naqvi-CV.pdf",
   dossierStats: [
-    { label: "Degree Level", value: "EQF Level 6 · 132 Credit Hours" },
-    { label: "Undergraduate Thesis", value: "HIPAA-Aligned Centralized Healthcare Platform" },
+    { label: "Degree Level", value: "Undergraduate qualification · Bachelor's level" },
+    { label: "Undergraduate Project", value: "Centralized Digital Healthcare Platform (FYP)" },
     { label: "Industry Role", value: "Software Engineer, Techlogix (OBDX Banking)" },
-    { label: "Research Focus", value: "System Security, Privacy & Assurance" },
+    {
+      label: "Research Interests",
+      value: "Application Security · System Security · Privacy & Security Assurance",
+    },
   ],
   highlights: [
     {
       kicker: "Academic Standing",
       metric: "3.795 / 4.00",
-      label: "B.S. Computer Science CGPA (132 credits)",
+      label: "B.Sc. Computer Science CGPA (132 credits)",
       href: "#academic",
     },
     {
@@ -83,7 +86,7 @@ export const experiences = [
     period: "Dec 2025 – Present",
     type: "Full-time",
     summary:
-      "Customizing and maintaining Oracle Banking Digital Experience (OBDX) mobile and web portals for a large-scale enterprise digital banking deployment.",
+      "Customizing and maintaining Oracle Banking Digital Experience (OBDX) mobile and web portals for one of Pakistan's largest banks.",
     contributions: [
       "Developed and maintained the mobile application and web portal, delivering new features, client change requests, and production fixes.",
       "Built and debugged REST APIs and SQL/Oracle database workflows across core banking modules including payee and biller flows.",
@@ -189,7 +192,7 @@ export const projects = [
     year: "2025",
     featured: true,
     summary:
-      "B.S. Computer Science thesis at NEDUET unifying patient medical records, remote consultations, e-prescriptions, and HIPAA-aligned security controls.",
+      "B.Sc. Computer Science final year project at NEDUET unifying patient medical records, remote consultations, e-prescriptions, and HIPAA-aligned security controls.",
     repoUrl: "",
     liveUrl: "",
     coverImage: {
@@ -356,12 +359,12 @@ export const projects = [
 ];
 
 export const education = {
-  degree: "Bachelor of Science in Computer Science",
+  degree: "B.Sc. Computer Science",
   institution: "NED University of Engineering and Technology (NEDUET)",
   location: "Karachi, Pakistan",
   period: "Oct 2021 – Sep 2025",
   cgpa: "3.795 / 4.00",
-  credits: "132 Credit Hours (EQF Level 6)",
+  credits: "132 Credit Hours · Bachelor's level",
   thesis: "A Centralized Healthcare Platform with Enhanced Services and Consultations",
   coursework: [
     "Network & Information Security",

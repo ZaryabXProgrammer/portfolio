@@ -54,8 +54,9 @@ export default function CveChart({ data }) {
 
   return (
     <section
+      id="cve"
       aria-label="Global vulnerability disclosure growth"
-      className="border-b border-line/80"
+      className="scroll-mt-20 border-b border-line/80"
     >
       <div className="w-full px-6 py-20 sm:px-10 md:py-28 lg:px-16 xl:px-24">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">

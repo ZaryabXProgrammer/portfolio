@@ -12,6 +12,7 @@ import CveChart from "../components/CveChart";
 import ProjectsSection from "../components/ProjectsSection";
 import TechBadge from "../components/TechBadge";
 import IssuerLogo from "../components/IssuerLogo";
+import SectionNavigator from "../components/SectionNavigator";
 import { getLiveSecurityMetrics } from "../lib/cveData";
 import {
   siteConfig,
@@ -36,7 +37,7 @@ export default async function HomePage() {
 
       <main id="main-content" className="flex-1">
         {/* Hero */}
-        <section className="relative overflow-hidden border-b border-line/80">
+        <section id="top" className="relative overflow-hidden border-b border-line/80">
           {/* Softly blurred atmospheric graduation milestone backdrop with light parallax */}
           <ParallaxBackdrop className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
             <Image
@@ -138,7 +139,7 @@ export default async function HomePage() {
                 <div className="group relative aspect-[4/3] w-full overflow-hidden border-b border-line/70 bg-graphite">
                   <Image
                     src="/images/zaryab-portrait.jpg"
-                    alt="Graduation portrait of Syed Muhammad Zaryab Haider Naqvi, B.S. Computer Science, NEDUET"
+                    alt="Graduation portrait of Syed Muhammad Zaryab Haider Naqvi, B.Sc. Computer Science, NEDUET"
                     fill
                     priority
                     unoptimized
@@ -155,7 +156,7 @@ export default async function HomePage() {
                   />
                   <div className="absolute right-5 bottom-3.5 left-5 flex items-center justify-between">
                     <span className="font-mono text-xs text-lime-soft">
-                      B.S. Computer Science · NEDUET
+                      B.Sc. Computer Science · NEDUET
                     </span>
                     <span className="rounded-full border border-lime-accent/35 bg-graphite/80 px-2.5 py-0.5 font-mono text-[11px] text-lime-accent backdrop-blur-md">
                       Class of 2025
@@ -612,7 +613,7 @@ export default async function HomePage() {
         </MotionReveal>
 
         {/* Technical Skills */}
-        <section className="border-b border-line/80">
+        <section id="skills" className="scroll-mt-20 border-b border-line/80">
           <MotionReveal className="w-full px-6 py-20 sm:px-10 md:py-28 lg:px-16 xl:px-24">
             <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
               <h2 className="font-display text-4xl font-medium text-ink sm:text-5xl">
@@ -721,6 +722,7 @@ export default async function HomePage() {
       </main>
 
       <Footer />
+      <SectionNavigator />
     </div>
   );
 }

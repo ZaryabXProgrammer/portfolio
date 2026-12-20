@@ -15,7 +15,7 @@ function matchesFilter(project, filterId) {
   if (filterId === "all") return true;
   const cat = project.category.toLowerCase();
   if (filterId === "security") {
-    return cat.includes("security") || cat.includes("ml");
+    return cat.includes("ml");
   }
   if (filterId === "thesis") {
     return cat.includes("thesis");
