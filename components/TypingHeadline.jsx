@@ -41,7 +41,7 @@ export default function TypingHeadline() {
   return (
     <h1
       aria-label={`${LINE_ONE} ${LINE_TWO}`}
-      className="relative mt-5 font-sans text-5xl font-bold leading-[1.03] tracking-tight text-ink sm:text-6xl lg:text-7xl xl:text-[5.5rem]"
+      className="relative mt-5 font-sans text-[2.6rem] font-bold leading-[1.05] tracking-tight text-ink sm:text-6xl sm:leading-[1.03] lg:text-7xl xl:text-[5.5rem]"
     >
       {/* Invisible full-text sizer prevents any layout shift while typing */}
       <span aria-hidden="true" className="invisible block select-none">
@@ -56,13 +56,13 @@ export default function TypingHeadline() {
         <span>
           {lineOneText}
           {typingLineOne && (
-            <span className="ml-1 inline-block h-[0.82em] w-[3px] translate-y-[0.06em] animate-pulse bg-lime-accent align-baseline" />
+            <span className="caret-blink ml-1 inline-block h-[0.82em] w-[3px] translate-y-[0.06em] bg-lime-accent align-baseline" />
           )}
         </span>
         <span className="font-display mt-1 block font-normal italic text-lime-soft">
           {lineTwoText}
           {!typingLineOne && (
-            <span className="ml-1 inline-block h-[0.8em] w-[3px] translate-y-[0.06em] animate-pulse bg-lime-accent align-baseline" />
+            <span className="caret-blink ml-1 inline-block h-[0.8em] w-[3px] translate-y-[0.06em] bg-lime-accent align-baseline" />
           )}
         </span>
       </span>

@@ -92,8 +92,9 @@ export const experiences = [
       "Built and debugged REST APIs and SQL/Oracle database workflows across core banking modules including payee and biller flows.",
       "Strengthened Android application security against banking threats through runtime integrity defenses, mobile threat detection, and hardened client-server transport controls.",
       "Introduced Redis caching for high-traffic endpoints to reduce database load and improve API responsiveness.",
-      "Audited enterprise application codebases for security vulnerabilities, fixed them, and shipped security patches to production.",
+      "Audited the enterprise application codebase for security vulnerabilities, fixed them, and shipped security patches to production.",
       "Analyzed production crash reports from Google Play Console, isolated root causes, and improved mobile stability.",
+      "Built a Spring Boot bulk-download service linked to OBDX, compressing large CSV files into ZIP archives and reducing download time for 1M+ entries to under 5 seconds.",
     ],
     stack: [
       "Java",
@@ -359,7 +360,7 @@ export const projects = [
 ];
 
 export const education = {
-  degree: "B.Sc. Computer Science",
+  degree: "Bachelor of Science in Computer Science",
   institution: "NED University of Engineering and Technology (NEDUET)",
   location: "Karachi, Pakistan",
   period: "Oct 2021 – Sep 2025",
@@ -436,7 +437,7 @@ export const awards = [
     date: "Apr 2026",
     highlight: "Engineering & Security Recognition",
     description:
-      "Earned recognition for shipping production banking features, strengthening Android mobile security against emerging attack vectors, and providing extended onsite engineering support.",
+      "Earned recognition for shipping production banking features, strengthening Android mobile security against emerging attack vectors, and providing extended onsite support.",
     image: {
       src: "/images/award-techlogix-achiever.jpg",
       alt: "Techlogix Achiever of the Month April 2026 certificate awarded to Syed Muhammad Zaryab Haider Naqvi",
@@ -451,7 +452,7 @@ export const awards = [
     date: "March 2025",
     highlight: "2nd Place · PKR 300,000 Prize",
     description:
-      "Built a high-volume decentralized Web3 game on the Anryton mainnet supporting concurrent player interactions, placing 2nd.",
+      "Built a high-volume decentralized Web3 game on the Anryton mainnet supporting concurrent player interactions, securing 2nd place and a PKR 300,000 prize.",
     image: {
       src: "/images/competition-anryton.jpg",
       alt: "Team receiving the 2nd Place PKR 300,000 prize check at the Anryton Blockchain Hackathon at NIC Karachi",

@@ -159,6 +159,10 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
+          <div className="mt-4 flex items-center justify-between border-t border-line/70 pt-4 sm:hidden">
+            <span className="font-mono text-xs text-muted">Theme &amp; Mode</span>
+            <ThemeSwitcher />
+          </div>
         </nav>
       )}
 

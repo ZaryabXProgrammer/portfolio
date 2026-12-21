@@ -99,6 +99,21 @@ h4 {
   transition: opacity 400ms ease;
 }
 
+@keyframes caret-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.caret-blink {
+  animation: caret-blink 1.05s step-end infinite;
+}
+
 /* Clean Light Mode surface overrides */
 html[data-mode="light"] .bg-dot-grid {
   background-image: radial-gradient(

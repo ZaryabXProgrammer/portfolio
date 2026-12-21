@@ -12,6 +12,7 @@ import CveChart from "../components/CveChart";
 import ProjectsSection from "../components/ProjectsSection";
 import TechBadge from "../components/TechBadge";
 import IssuerLogo from "../components/IssuerLogo";
+import ParticipationGallery from "../components/ParticipationGallery";
 import SectionNavigator from "../components/SectionNavigator";
 import { getLiveSecurityMetrics } from "../lib/cveData";
 import {
@@ -60,9 +61,18 @@ export default async function HomePage() {
           <div className="relative z-10 flex min-h-[calc(100vh-5rem)] w-full flex-col justify-between">
             <div className="grid w-full flex-1 items-center gap-10 px-6 py-10 sm:px-10 lg:grid-cols-12 lg:px-16 lg:py-10 xl:px-24">
               <div className="lg:col-span-7 xl:col-span-8">
-                <p className="font-mono text-sm text-lime-soft">
-                  {siteConfig.name} · {siteConfig.location}
-                </p>
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <span
+                    aria-hidden="true"
+                    className="h-4 w-[2px] rounded-full bg-lime-accent"
+                  />
+                  <span className="text-base font-semibold tracking-tight text-ink sm:text-lg">
+                    {siteConfig.name}
+                  </span>
+                  <span className="font-mono text-xs text-lime-soft sm:text-sm">
+                    · {siteConfig.location}
+                  </span>
+                </div>
 
                 <TypingHeadline />
 
@@ -457,55 +467,7 @@ export default async function HomePage() {
               </div>
             )}
 
-            {participation.length > 0 && (
-              <div className="mt-12 border-t border-line/70 pt-8">
-                <h3 className="text-sm font-semibold text-muted">
-                  Fellowships, Competitions &amp; Community Activities
-                </h3>
-                <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                  {participation.map((item) => (
-                    <article
-                      key={item.title}
-                      className="glass-panel glass-panel-hover group/cert flex flex-col overflow-hidden rounded-xl"
-                    >
-                      {item.image && (
-                        <div className="relative h-48 w-full overflow-hidden border-b border-line/70 bg-graphite sm:h-52">
-                          <Image
-                            src={item.image.src}
-                            alt={item.image.alt}
-                            fill
-                            quality={92}
-                            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                            className="object-contain p-2 brightness-[0.86] transition-all duration-300 group-hover/cert:scale-[1.02] group-hover/cert:brightness-100"
-                          />
-                          <div
-                            aria-hidden="true"
-                            className="theme-image-tint pointer-events-none absolute inset-0 group-hover/cert:opacity-25"
-                          />
-                        </div>
-                      )}
-                      <div className="flex flex-1 flex-col p-4">
-                        <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
-                          <span className="font-mono text-lime-soft/80">
-                            {item.badge}
-                          </span>
-                          <span className="font-mono text-muted">{item.date}</span>
-                        </div>
-                        <h4 className="mt-1.5 text-base font-semibold text-ink">
-                          {item.title}
-                        </h4>
-                        <p className="mt-0.5 text-xs text-muted">
-                          {item.organizer}
-                        </p>
-                        <p className="mt-2 text-xs leading-relaxed text-muted">
-                          {item.note}
-                        </p>
-                      </div>
-                    </article>
-                  ))}
-                </div>
-              </div>
-            )}
+            <ParticipationGallery items={participation} />
           </MotionReveal>
         </section>
 
@@ -687,12 +649,12 @@ export default async function HomePage() {
                     </svg>
                   </a>
 
-                  <div className="grid grid-cols-3 gap-2.5">
+                  <div className="grid grid-cols-3 gap-2 sm:gap-2.5">
                     <a
                       href={siteConfig.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center rounded-xl border border-line bg-graphite/80 px-4 py-3 text-sm font-medium text-ink transition-colors hover:border-lime-accent/50 hover:text-lime-soft"
+                      className="inline-flex items-center justify-center rounded-xl border border-line bg-graphite/80 px-3 py-3 text-xs font-medium text-ink transition-colors hover:border-lime-accent/50 hover:text-lime-soft sm:px-4 sm:text-sm"
                     >
                       GitHub
                     </a>
@@ -701,7 +663,7 @@ export default async function HomePage() {
                         href={siteConfig.linkedin}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center rounded-xl border border-line bg-graphite/80 px-4 py-3 text-sm font-medium text-ink transition-colors hover:border-lime-accent/50 hover:text-lime-soft"
+                        className="inline-flex items-center justify-center rounded-xl border border-line bg-graphite/80 px-3 py-3 text-xs font-medium text-ink transition-colors hover:border-lime-accent/50 hover:text-lime-soft sm:px-4 sm:text-sm"
                       >
                         LinkedIn
                       </a>
@@ -709,7 +671,7 @@ export default async function HomePage() {
                     <a
                       href={siteConfig.cvPath}
                       download={siteConfig.cvFilename}
-                      className="inline-flex items-center justify-center rounded-xl border border-line bg-graphite/80 px-4 py-3 text-sm font-medium text-lime-soft transition-colors hover:border-lime-accent"
+                      className="inline-flex items-center justify-center rounded-xl border border-line bg-graphite/80 px-3 py-3 text-xs font-medium text-lime-soft transition-colors hover:border-lime-accent sm:px-4 sm:text-sm"
                     >
                       CV (PDF)
                     </a>

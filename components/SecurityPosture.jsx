@@ -71,7 +71,7 @@ export default function SecurityPosture() {
           id="security-posture-panel"
           role="region"
           aria-label="Site security and privacy posture"
-          className="glass-panel absolute right-0 bottom-full z-50 mb-3 w-80 rounded-xl p-5 shadow-2xl sm:w-96"
+          className="glass-panel fixed right-4 bottom-20 left-4 z-50 rounded-xl p-5 shadow-2xl sm:absolute sm:right-0 sm:bottom-full sm:left-auto sm:mb-3 sm:w-96"
         >
           <div className="flex items-center justify-between border-b border-line/70 pb-3">
             <p className="font-mono text-xs font-medium text-lime-accent">
