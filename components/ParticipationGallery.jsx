@@ -86,11 +86,11 @@ export default function ParticipationGallery({ items }) {
                 </span>
                 <span className="font-mono text-muted">{item.date}</span>
               </div>
-              <h4 className="mt-1.5 text-base font-semibold text-ink">
+              <h4 className="mt-1.5 text-lg font-semibold text-ink">
                 {item.title}
               </h4>
-              <p className="mt-0.5 text-xs text-muted">{item.organizer}</p>
-              <p className="mt-2 text-xs leading-relaxed text-muted">
+              <p className="mt-0.5 text-sm text-muted">{item.organizer}</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
                 {item.note}
               </p>
             </div>

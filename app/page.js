@@ -250,7 +250,7 @@ export default async function HomePage() {
             </h2>
 
             <div className="mt-12 grid gap-12 lg:grid-cols-12">
-              <div className="space-y-6 text-base leading-[1.85] text-muted sm:text-[17px] lg:col-span-6">
+              <div className="space-y-6 text-[17px] leading-[1.85] text-muted sm:text-lg lg:col-span-6">
                 {aboutSection.paragraphs.map((text, idx) => (
                   <p key={idx} className="max-w-3xl">
                     {text}
@@ -275,7 +275,7 @@ export default async function HomePage() {
                         />
                         {interest.title}
                       </dt>
-                      <dd className="mt-1.5 pl-4.5 text-[15px] leading-relaxed text-muted">
+                      <dd className="mt-1.5 pl-4.5 text-base leading-relaxed text-muted">
                         {interest.detail}
                       </dd>
                     </div>
@@ -359,7 +359,7 @@ export default async function HomePage() {
                           {exp.summary}
                         </p>
 
-                        <ul className="mt-5 space-y-3.5 border-t border-line/60 pt-5 text-base leading-[1.8] text-muted">
+                        <ul className="mt-5 space-y-3.5 border-t border-line/60 pt-5 text-base leading-[1.8] text-muted sm:text-[17px]">
                           {exp.contributions.map((point, pointIdx) => (
                             <li key={pointIdx} className="flex gap-3.5">
                               <span
@@ -435,7 +435,7 @@ export default async function HomePage() {
                     <h3 className="mt-2 text-xl font-semibold text-ink">
                       {award.title}
                     </h3>
-                    <p className="mt-3 text-[15px] leading-relaxed text-muted">
+                    <p className="mt-3 text-base leading-relaxed text-muted">
                       {award.description}
                     </p>
                   </div>

@@ -100,14 +100,14 @@ export default async function ProjectDetailPage({ params }) {
           <div className="mt-10 space-y-10">
             <section>
               <h2 className="text-2xl font-medium text-ink">Context &amp; Problem</h2>
-              <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">
+              <p className="mt-3 max-w-2xl text-base leading-[1.8] text-muted sm:text-lg">
                 {project.context}
               </p>
             </section>
 
             <section>
               <h2 className="text-2xl font-medium text-ink">My Contribution</h2>
-              <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted">
+              <p className="mt-3 max-w-2xl text-base leading-[1.8] text-muted sm:text-lg">
                 {project.contribution}
               </p>
             </section>
@@ -116,7 +116,7 @@ export default async function ProjectDetailPage({ params }) {
               <h2 className="text-2xl font-medium text-ink">
                 Technical Approach &amp; Implementation
               </h2>
-              <ul className="mt-3 max-w-2xl space-y-2.5 text-base leading-relaxed text-muted">
+              <ul className="mt-3 max-w-2xl space-y-2.5 text-base leading-[1.8] text-muted sm:text-lg">
                 {project.technicalApproach.map((item, idx) => (
                   <li key={idx} className="flex gap-3">
                     <span
@@ -134,7 +134,7 @@ export default async function ProjectDetailPage({ params }) {
                 <h2 className="text-base font-semibold text-ink">
                   Challenges &amp; Trade-offs
                 </h2>
-                <p className="mt-2.5 text-sm leading-relaxed text-muted">
+                <p className="mt-2.5 text-[15px] leading-relaxed text-muted sm:text-base">
                   {project.challenges}
                 </p>
               </section>
@@ -143,7 +143,7 @@ export default async function ProjectDetailPage({ params }) {
                 <h2 className="text-base font-semibold text-ink">
                   What I Learned
                 </h2>
-                <p className="mt-2.5 text-sm leading-relaxed text-muted">
+                <p className="mt-2.5 text-[15px] leading-relaxed text-muted sm:text-base">
                   {project.learned}
                 </p>
               </section>

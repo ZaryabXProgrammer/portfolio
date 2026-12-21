@@ -132,7 +132,7 @@ export default function SecurityExplorer() {
 
         <div className="glass-panel mt-10 rounded-2xl p-6 sm:p-8 lg:p-10">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line/70 pb-6">
-            <p className="max-w-3xl text-base text-ink/90">
+            <p className="max-w-3xl text-base text-ink/90 sm:text-lg">
               {activeTrack.summary}
             </p>
             <span className="rounded-md border border-lime-accent/35 bg-graphite px-3 py-1 font-mono text-xs text-lime-soft">
@@ -193,7 +193,7 @@ export default function SecurityExplorer() {
                 <p className="font-mono text-xs text-muted">
                   Risk / Failure Mode
                 </p>
-                <p className="mt-2 text-[15px] leading-relaxed text-ink/90">
+                <p className="mt-2 text-base leading-relaxed text-ink/90">
                   {activeStage.threat}
                 </p>
               </div>
@@ -201,7 +201,7 @@ export default function SecurityExplorer() {
                 <p className="font-mono text-xs text-lime-accent">
                   Engineering &amp; Defensive Control
                 </p>
-                <p className="mt-2 text-[15px] leading-relaxed text-ink/90">
+                <p className="mt-2 text-base leading-relaxed text-ink/90">
                   {activeStage.defense}
                 </p>
               </div>

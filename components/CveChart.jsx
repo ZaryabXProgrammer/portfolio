@@ -65,7 +65,7 @@ export default function CveChart({ data }) {
             <h2 className="font-display text-3xl font-medium text-ink sm:text-4xl">
               Why Security Response Can&apos;t Wait
             </h2>
-            <p className="mt-2.5 text-sm leading-relaxed text-muted sm:text-base">
+            <p className="mt-2.5 text-base leading-relaxed text-muted sm:text-[17px]">
               Live NIST and CISA data shows how fast vulnerabilities are
               growing, and why security needs to be built into software from the
               start.
@@ -238,7 +238,7 @@ export default function CveChart({ data }) {
             <h3 className="font-display text-xl font-medium text-lime-accent">
               What I bring today
             </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-ink/90 sm:text-[15px]">
+            <p className="mt-1.5 text-base leading-relaxed text-ink/90">
               Production web and mobile engineering experience, understanding
               how real systems are built, where gaps slip in, and how to ship
               safe security fixes.
@@ -248,7 +248,7 @@ export default function CveChart({ data }) {
             <h3 className="font-display text-xl font-medium text-lime-soft">
               What I am studying next
             </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-ink/90 sm:text-[15px]">
+            <p className="mt-1.5 text-base leading-relaxed text-ink/90">
               Building deeper security foundations through labs and a planned
               master&apos;s in cybersecurity to help prevent flaws earlier in
               software design, growing as an application security engineer and
