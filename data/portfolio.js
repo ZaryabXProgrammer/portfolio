@@ -92,6 +92,7 @@ export const experiences = [
       "Built and debugged REST APIs and SQL/Oracle database workflows across core banking modules including payee and biller flows.",
       "Strengthened Android application security against banking threats through runtime integrity defenses, mobile threat detection, and hardened client-server transport controls.",
       "Introduced Redis caching for high-traffic endpoints to reduce database load and improve API responsiveness.",
+      "Moved financial and non-financial notifications from synchronous REST calls to Redis Streams for asynchronous processing.",
       "Audited the enterprise application codebase for security vulnerabilities, fixed them, and shipped security patches to production.",
       "Analyzed production crash reports from Google Play Console, isolated root causes, and improved mobile stability.",
       "Built a Spring Boot bulk-download service linked to OBDX, compressing large CSV files into ZIP archives and reducing download time for 1M+ entries to under 5 seconds.",

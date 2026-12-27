@@ -1,7 +1,7 @@
 import { projects } from "../data/portfolio";
 
 export default function sitemap() {
-  const baseUrl = "https://zaryab-portfolio.vercel.app";
+  const baseUrl = "https://zaryabsportfolio.vercel.app";
 
   const projectRoutes = projects.map((project) => ({
     url: `${baseUrl}/projects/${project.slug}`,
